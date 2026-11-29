@@ -16,4 +16,4 @@ The [2D airfoil trade study](03_Aerodynamics/Airfoil_Trade_Study/Airfoil_Trade_S
 
 Record the assumptions, method, result, trade-offs, selected option, reason for selection and remaining validation with each major decision. Before carrying a result into V2, check whether changes in mass, geometry, airfoil, CG or propulsion affect it.
 
-The [V1 aerodynamic archive](../02_Aerodynamics/V1_Preliminary/) and [V1 stability archive](../03_Stability_Control/V1_Preliminary/) document the earlier design iteration.
+The [V1 aerodynamic archive](../V1_Preliminary/02_Aerodynamics/V1_Preliminary/) and [V1 stability archive](../V1_Preliminary/03_Stability_Control/V1_Preliminary/) document the earlier design iteration.
