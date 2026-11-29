@@ -9,8 +9,8 @@ The [2D airfoil trade study](03_Aerodynamics/Airfoil_Trade_Study/Airfoil_Trade_S
 | [Requirements](01_Requirements/README.md) | Mission, geometry and sizing basis recorded |
 | [Mass budget](02_Mass_CG/Mass_Budget/README.md) and [CG](02_Mass_CG/CG_Analysis/README.md) | Design mass set at 630 g. Component-placement CG estimate is preliminary |
 | [Airfoil trade study](03_Aerodynamics/Airfoil_Trade_Study/Airfoil_Trade_Study.md) | Initial screening workbook archived. Extended finalist results recorded from the design handoff |
-| [3D wing](03_Aerodynamics/Wing_3D/README.md) | Next analysis |
-| [Stability and control](04_Stability_Control/README.md) | Tail geometry and initial CG carried into the setup for validation |
+| [3D wing](03_Aerodynamics/Wing_3D/README.md) | 6 and 8 m/s wing-only polars and plots archived. Stall peak unresolved |
+| [Stability and control](04_Stability_Control/README.md) | [Wing-and-tail setup](04_Stability_Control/Wing_Tail_Setup.md) prepared for trim and static-margin checks |
 | [Propulsion](05_Propulsion/README.md) | Revised hardware recorded. Performance pending |
 | [Structures](06_Structures/README.md), [CAD](07_CAD/README.md) and [manufacturing](08_Manufacturing/README.md) | Concepts and input geometry recorded. Detailed design follows analysis |
 
