@@ -1,96 +1,24 @@
-## Choose a cutting layout
-
-[Compare layouts](02_Print/Compare.md) · [C8 hand cutting](02_Print/C8/Start.pdf) · [C7 compact](02_Print/C7/Start.pdf)
-
-Use the matching templates, offcuts and Excel tracker in the chosen folder. The instructions below describe the original P1 layout.
-
-## P1 · Start before cutting
-
-[Final review](01_Manual/Prebuild.md) · [Materials and joint trials](01_Manual/Prebuild.pdf) · [Printable sequence](01_Manual/Build_sequence.pdf) · [Excel tracker](04_Records/Weight_tracker.xlsx)
-
-Use eight stock sheets and the additional A4 offcut template. See handbook pp. 127–136 first. Physical checks remain open.
-
 # RC Aircraft V3 · R7 M4
 
+**C8 is the current hand-cutting layout.** Start with the [offline dashboard](00_START_HERE/START_HERE.html) or the [C8 printing instructions](05_Manufacturing/Cutting_Templates/README.md). Use only the C8 sheet numbers, templates and tracker.
 
+1,200 mm span · 0° dihedral · 2 mm balsa · V2 equipment · 614 g target
 
-[Open the offline start page](START_HERE.html)
+Estimated mass is 612.72 g. Actual mass, balance, joint strength, hardware fit and flight acceptance remain open. Begin with stock inspection and scrap trials. Keep structural bonding on hold until approved.
 
+| Open | Contents |
+|---|---|
+| [Design specifications](01_Design_Specifications/Prebuild.md) | Materials, measurements and joint trials |
+| [SolidWorks](02_SolidWorks/R7_M4.SLDASM) | Assembly and eight parts |
+| [Aerodynamics and stability](03_Aerodynamics_Stability/README.md) | XFLR5 and MATLAB study with earlier assumptions |
+| [Structures](04_Structures/README.md) | Mechanical checks and unresolved limits |
+| [C8 cutting templates](05_Manufacturing/Cutting_Templates/Start.pdf) | Seven long sheets and one wide sheet |
+| [Assembly jigs](05_Manufacturing/Assembly_Jigs/Jigs_whole.pdf) | Full-size alignment references |
+| [Assembly manual](05_Manufacturing/Assembly_Manual/R7_Manual.pdf) | 136 pages with the C8 register |
+| [Build sequence](05_Manufacturing/Assembly_Manual/Build_sequence.pdf) | 30 printable steps |
+| [Electronics](06_Electronics/README.md) | V2 installation and linkage records |
+| [Testing and QC](07_Testing_QC/README.md) | Ground tests, joint records and acceptance checks |
+| [Weight budget](08_Weight_Budget/Weight_tracker.xlsx) | C8 stock, component ledger and balance |
+| [Archive](09_Archive/README.md) | P1, C7 and historical MATLAB inputs |
 
-
-R7 M4 is the current bench prototype. The estimated mass is 612.72 g against a 614 g target. Physical mass, balance, hardware fit and structural acceptance remain open.
-
-
-
-Read pages 63–80 before cutting. They supersede the older mechanical details. Keep both rear spars uncut. Find the fold on page 75, service access on 77 and tolerances on 80.
-
-
-
-## Current workshop edition
-
-[136-page handbook](01_Manual/R7_Manual.pdf) · [Exploded assembly](01_Manual/M4_Exploded.pdf) · [View index](01_Manual/M4_View_index.csv) · [Print audit](02_Print/M4_Print_audit.pdf) · [Testing manual](01_Manual/Ground_and_flight.pdf)
-
-Use pages 84–114 for the M4 assembly sequence, 115–116 for printing and 117–126 for testing. The original pages 1–83 retain their numbering. Earlier V-series images and glue maps illustrate base construction only. Use the new M4 views for current geometry. Print from 02_Print only. Replace older whole-part sets and masters together. All test stages start OPEN.
-
-## Build manual
-
-
-
-[136-page workshop manual](01_Manual/R7_Manual.pdf) · [Gluing guide](01_Manual/R7_Gluing_Guide.pdf) · [Workshop gauges](01_Manual/03_Workshop_guide.pdf) · [Illustrated notes](01_Manual/R7_Manual.md)
-
-
-
-## Print and cut
-
-
-
-[Print order and paper sizes](02_Print/README.md) · [M4 fit templates](02_Print/Fit_templates.pdf) · [Whole-part sheet index](02_Print/Print_index.csv) · [Assembly jigs](02_Print/Jigs_whole.pdf)
-
-
-
-## SolidWorks
-
-
-
-[Native assembly](13_R7/Freeze/R7_Balsa/Mechanical_M4/CAD/R7_M4.SLDASM) · [STEP export](13_R7/Freeze/R7_Balsa/Mechanical_M4/CAD/R7_M4.step) · [315 body drawings](03_Engineering/Body_drawings.pdf) · [Find a drawing](03_Engineering/Drawing_index.csv)
-
-
-
-## Fit and motion
-
-
-
-[M4 engineering report](03_Engineering/README.md) · [Tolerance stack](03_Engineering/Tolerances.csv) · [Control sweep](03_Engineering/Checks/Sweep.csv) · [Combined tail travel](03_Engineering/Combined_tail.csv)
-
-
-
-## Workshop records
-
-
-
-[Mass and balance](04_Records/Mass_CG.csv) · [Inspection log](04_Records/Inspection_log.csv) · [Glue log](04_Records/Glue_log.csv) · [Rod calculator](04_Records/Rod_lengths.html) · [All records](04_Records/README.md)
-
-
-
-## Flight study
-
-
-
-[Baseline and dependencies](13_R7/README.md) · [XFLR5 project](13_R7/R7.xfl) · [MATLAB study](13_R7/Study.m) · [Bank response](13_R7/Freeze/Bank.csv)
-
-
-
-## Folder conventions
-
-
-
-01_Manual holds the handbook and base illustrations. 02_Print holds the printable layouts. 03_Engineering holds M4 calculations and fit evidence. 04_Records contains the editable workshop records. 11_Revision_E and 13_R7 retain their numbers to preserve existing MATLAB and SolidWorks references. Extract the complete ZIP before opening the assembly.
-
-
-
-## Recovery and history
-
-
-
-The untouched original tree is under C:/Users/User/RC-Aircraft-Design_Archive/V3_before_cleanup/V3 on the original computer. Its parent contains Original.csv with each original path, size and SHA-256, and Mapping.csv with retained paths. Earlier revisions, old ZIPs, simulation scratch files, diagnostic outputs, duplicate logs, lock files and historical screenshots remain there. The working ZIP excludes the recovery archive. Use the [checksums](Manifest.csv) to check this edition before modifying logs.
-
+[Exploded assembly](05_Manufacturing/Assembly_Manual/M4_Exploded.pdf) · [Gluing guide](05_Manufacturing/Assembly_Manual/R7_Gluing_Guide.pdf) · [Inspection log](07_Testing_QC/Inspection_log.csv) · [File checksums](Manifest.csv)
