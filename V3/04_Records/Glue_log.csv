@@ -1,0 +1,18 @@
+﻿Step,View,Group,Dry plan g,Dry fit g,Cured g,Retained g,Delta g,Adhesive and batch,Temperature C,Mix time,Clamp on,Released,Inspection
+1,V15,Cabin walls and floors,1.2,,,"=IF(COUNT(E2:F2)=2,F2-E2,"""")","=IF(ISNUMBER(G2),G2-D2,"""")",,,,,,
+2,V02,Firewall and doublers,0.65,,,"=IF(COUNT(E3:F3)=2,F3-E3,"""")","=IF(ISNUMBER(G3),G3-D3,"""")",,,,,,
+3,V03,Wing seat and pickups,0.35,,,"=IF(COUNT(E4:F4)=2,F4-E4,"""")","=IF(ISNUMBER(G4),G4-D4,"""")",,,,,,
+4,V04,Boom and saddle links,0.8,,,"=IF(COUNT(E5:F5)=2,F5-E5,"""")","=IF(ISNUMBER(G5),G5-D5,"""")",,,,,,
+5,V05,Stabilizer frame,0.45,,,"=IF(COUNT(E6:F6)=2,F6-E6,"""")","=IF(ISNUMBER(G6),G6-D6,"""")",,,,,,
+6,V06,Fin frame,0.4,,,"=IF(COUNT(E7:F7)=2,F7-E7,"""")","=IF(ISNUMBER(G7),G7-D7,"""")",,,,,,
+7,V18,Tail installation,0.35,,,"=IF(COUNT(E8:F8)=2,F8-E8,"""")","=IF(ISNUMBER(G8),G8-D8,"""")",,,,,,
+8,V16,"Web, caps and cheeks",1.5,,,"=IF(COUNT(E9:F9)=2,F9-E9,"""")","=IF(ISNUMBER(G9),G9-D9,"""")",,,,,,
+9,V08,Center rib doublers,0.1,,,"=IF(COUNT(E10:F10)=2,F10-E10,"""")","=IF(ISNUMBER(G10),G10-D10,"""")",,,,,,
+10,V09,Starboard panel,1.35,,,"=IF(COUNT(E11:F11)=2,F11-E11,"""")","=IF(ISNUMBER(G11),G11-D11,"""")",,,,,,
+11,V10,Port panel,1.35,,,"=IF(COUNT(E12:F12)=2,F12-E12,"""")","=IF(ISNUMBER(G12),G12-D12,"""")",,,,,,
+12,V17,Gear mounting plate,0.35,,,"=IF(COUNT(E13:F13)=2,F13-E13,"""")","=IF(ISNUMBER(G13),G13-D13,"""")",,,,,,
+13,V11,Main spring and wheels,0,,,"=IF(COUNT(E14:F14)=2,F14-E14,"""")","=IF(ISNUMBER(G14),G14-D14,"""")",,,,,,
+14,V12,Tail fork and axle,0.1,,,"=IF(COUNT(E15:F15)=2,F15-E15,"""")","=IF(ISNUMBER(G15),G15-D15,"""")",,,,,,
+15,V13,Equipment and hatch,0,,,"=IF(COUNT(E16:F16)=2,F16-E16,"""")","=IF(ISNUMBER(G16),G16-D16,"""")",,,,,,
+16,V14,Final dry assembly,0,,,"=IF(COUNT(E17:F17)=2,F17-E17,"""")","=IF(ISNUMBER(G17),G17-D17,"""")",,,,,,
+,,Total,=SUM(D2:D17),,,"=IF(COUNT(G2:G17)=16,SUM(G2:G17),"""")","=IF(ISNUMBER(G18),G18-D18,"""")"

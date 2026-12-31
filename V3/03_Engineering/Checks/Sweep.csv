@@ -1,0 +1,321 @@
+Probe,Obstacle,mm3
+Rudder horn @-12.7,clear,0
+Rudder horn @-12,clear,0
+Rudder horn @-10,clear,0
+Rudder horn @-8,clear,0
+Rudder horn @-6,clear,0
+Rudder horn @-4,clear,0
+Rudder horn @-2,clear,0
+Rudder horn @2,clear,0
+Rudder horn @4,clear,0
+Rudder horn @6,clear,0
+Rudder horn @8,clear,0
+Rudder horn @10,clear,0
+Rudder horn @12,clear,0
+Rudder horn @13,clear,0
+Rudder pad @-12.7,clear,0
+Rudder pad @-12,clear,0
+Rudder pad @-10,clear,0
+Rudder pad @-8,clear,0
+Rudder pad @-6,clear,0
+Rudder pad @-4,clear,0
+Rudder pad @-2,clear,0
+Rudder pad @2,clear,0
+Rudder pad @4,clear,0
+Rudder pad @6,clear,0
+Rudder pad @8,clear,0
+Rudder pad @10,clear,0
+Rudder pad @12,clear,0
+Rudder pad @13,clear,0
+Elevator taper pad @-12.49,clear,0
+Elevator taper pad @-12,clear,0
+Elevator taper pad @-10,clear,0
+Elevator taper pad @-8,clear,0
+Elevator taper pad @-6,clear,0
+Elevator taper pad @-4,clear,0
+Elevator taper pad @-2,clear,0
+Elevator taper pad @2,clear,0
+Elevator taper pad @4,clear,0
+Elevator taper pad @6,clear,0
+Elevator taper pad @8,clear,0
+Elevator taper pad @10,clear,0
+Elevator taper pad @12,clear,0
+Elevator taper pad @12.49,clear,0
+R horn @-16.4,clear,0
+R horn @-16,clear,0
+R horn @-14,clear,0
+R horn @-12,clear,0
+R horn @-10,clear,0
+R horn @-8,clear,0
+R horn @-6,clear,0
+R horn @-4,clear,0
+R horn @-2,clear,0
+R horn @2,clear,0
+R horn @4,clear,0
+R horn @6,clear,0
+R horn @8,clear,0
+R horn @10,clear,0
+R horn @12,clear,0
+R horn @14,clear,0
+R horn @16,clear,0
+R horn @16.4,clear,0
+R pad @-16.4,clear,0
+R pad @-16,clear,0
+R pad @-14,clear,0
+R pad @-12,clear,0
+R pad @-10,clear,0
+R pad @-8,clear,0
+R pad @-6,clear,0
+R pad @-4,clear,0
+R pad @-2,clear,0
+R pad @2,clear,0
+R pad @4,clear,0
+R pad @6,clear,0
+R pad @8,clear,0
+R pad @10,clear,0
+R pad @12,clear,0
+R pad @14,clear,0
+R pad @16,clear,0
+R pad @16.4,clear,0
+Elevator offset horn @-12.49,clear,0
+Elevator offset horn @-12,clear,0
+Elevator offset horn @-10,clear,0
+Elevator offset horn @-8,clear,0
+Elevator offset horn @-6,clear,0
+Elevator offset horn @-4,clear,0
+Elevator offset horn @-2,clear,0
+Elevator offset horn @2,clear,0
+Elevator offset horn @4,clear,0
+Elevator offset horn @6,clear,0
+Elevator offset horn @8,clear,0
+Elevator offset horn @10,clear,0
+Elevator offset horn @12,clear,0
+Elevator offset horn @12.49,clear,0
+L horn @-16.4,clear,0
+L horn @-16,clear,0
+L horn @-14,clear,0
+L horn @-12,clear,0
+L horn @-10,clear,0
+L horn @-8,clear,0
+L horn @-6,clear,0
+L horn @-4,clear,0
+L horn @-2,clear,0
+L horn @2,clear,0
+L horn @4,clear,0
+L horn @6,clear,0
+L horn @8,clear,0
+L horn @10,clear,0
+L horn @12,clear,0
+L horn @14,clear,0
+L horn @16,clear,0
+L horn @16.4,clear,0
+L pad @-16.4,clear,0
+L pad @-16,clear,0
+L pad @-14,clear,0
+L pad @-12,clear,0
+L pad @-10,clear,0
+L pad @-8,clear,0
+L pad @-6,clear,0
+L pad @-4,clear,0
+L pad @-2,clear,0
+L pad @2,clear,0
+L pad @4,clear,0
+L pad @6,clear,0
+L pad @8,clear,0
+L pad @10,clear,0
+L pad @12,clear,0
+L pad @14,clear,0
+L pad @16,clear,0
+L pad @16.4,clear,0
+Film -1 0.94 @-16.4,clear,0
+Film -1 0.94 @-16,clear,0
+Film -1 0.94 @-14,clear,0
+Film -1 0.94 @-12,clear,0
+Film -1 0.94 @-10,clear,0
+Film -1 0.94 @-8,clear,0
+Film -1 0.94 @-6,clear,0
+Film -1 0.94 @-4,clear,0
+Film -1 0.94 @-2,clear,0
+Film -1 0.94 @2,clear,0
+Film -1 0.94 @4,clear,0
+Film -1 0.94 @6,clear,0
+Film -1 0.94 @8,clear,0
+Film -1 0.94 @10,clear,0
+Film -1 0.94 @12,clear,0
+Film -1 0.94 @14,clear,0
+Film -1 0.94 @16,clear,0
+Film -1 0.94 @16.4,clear,0
+Film 1 0.94 @-16.4,clear,0
+Film 1 0.94 @-16,clear,0
+Film 1 0.94 @-14,clear,0
+Film 1 0.94 @-12,clear,0
+Film 1 0.94 @-10,clear,0
+Film 1 0.94 @-8,clear,0
+Film 1 0.94 @-6,clear,0
+Film 1 0.94 @-4,clear,0
+Film 1 0.94 @-2,clear,0
+Film 1 0.94 @2,clear,0
+Film 1 0.94 @4,clear,0
+Film 1 0.94 @6,clear,0
+Film 1 0.94 @8,clear,0
+Film 1 0.94 @10,clear,0
+Film 1 0.94 @12,clear,0
+Film 1 0.94 @14,clear,0
+Film 1 0.94 @16,clear,0
+Film 1 0.94 @16.4,clear,0
+M4 Aileron -1 @-16.4,clear,0
+M4 Aileron -1 @-16,clear,0
+M4 Aileron -1 @-14,clear,0
+M4 Aileron -1 @-12,clear,0
+M4 Aileron -1 @-10,clear,0
+M4 Aileron -1 @-8,clear,0
+M4 Aileron -1 @-6,clear,0
+M4 Aileron -1 @-4,clear,0
+M4 Aileron -1 @-2,clear,0
+M4 Aileron -1 @2,clear,0
+M4 Aileron -1 @4,clear,0
+M4 Aileron -1 @6,clear,0
+M4 Aileron -1 @8,clear,0
+M4 Aileron -1 @10,clear,0
+M4 Aileron -1 @12,clear,0
+M4 Aileron -1 @14,clear,0
+M4 Aileron -1 @16,clear,0
+M4 Aileron -1 @16.4,clear,0
+Film -1 6 @-16.4,clear,0
+Film -1 6 @-16,clear,0
+Film -1 6 @-14,clear,0
+Film -1 6 @-12,clear,0
+Film -1 6 @-10,clear,0
+Film -1 6 @-8,clear,0
+Film -1 6 @-6,clear,0
+Film -1 6 @-4,clear,0
+Film -1 6 @-2,clear,0
+Film -1 6 @2,clear,0
+Film -1 6 @4,clear,0
+Film -1 6 @6,clear,0
+Film -1 6 @8,clear,0
+Film -1 6 @10,clear,0
+Film -1 6 @12,clear,0
+Film -1 6 @14,clear,0
+Film -1 6 @16,clear,0
+Film -1 6 @16.4,clear,0
+M4 Aileron 1 @-16.4,clear,0
+M4 Aileron 1 @-16,clear,0
+M4 Aileron 1 @-14,clear,0
+M4 Aileron 1 @-12,clear,0
+M4 Aileron 1 @-10,clear,0
+M4 Aileron 1 @-8,clear,0
+M4 Aileron 1 @-6,clear,0
+M4 Aileron 1 @-4,clear,0
+M4 Aileron 1 @-2,clear,0
+M4 Aileron 1 @2,clear,0
+M4 Aileron 1 @4,clear,0
+M4 Aileron 1 @6,clear,0
+M4 Aileron 1 @8,clear,0
+M4 Aileron 1 @10,clear,0
+M4 Aileron 1 @12,clear,0
+M4 Aileron 1 @14,clear,0
+M4 Aileron 1 @16,clear,0
+M4 Aileron 1 @16.4,clear,0
+Film 1 6 @-16.4,clear,0
+Film 1 6 @-16,clear,0
+Film 1 6 @-14,clear,0
+Film 1 6 @-12,clear,0
+Film 1 6 @-10,clear,0
+Film 1 6 @-8,clear,0
+Film 1 6 @-6,clear,0
+Film 1 6 @-4,clear,0
+Film 1 6 @-2,clear,0
+Film 1 6 @2,clear,0
+Film 1 6 @4,clear,0
+Film 1 6 @6,clear,0
+Film 1 6 @8,clear,0
+Film 1 6 @10,clear,0
+Film 1 6 @12,clear,0
+Film 1 6 @14,clear,0
+Film 1 6 @16,clear,0
+Film 1 6 @16.4,clear,0
+Rudder film 1 @-12.7,clear,0
+Rudder film 1 @-12,clear,0
+Rudder film 1 @-10,clear,0
+Rudder film 1 @-8,clear,0
+Rudder film 1 @-6,clear,0
+Rudder film 1 @-4,clear,0
+Rudder film 1 @-2,clear,0
+Rudder film 1 @2,clear,0
+Rudder film 1 @4,clear,0
+Rudder film 1 @6,clear,0
+Rudder film 1 @8,clear,0
+Rudder film 1 @10,clear,0
+Rudder film 1 @12,clear,0
+Rudder film 1 @13,clear,0
+Elevator film 1 @-12.49,clear,0
+Elevator film 1 @-12,clear,0
+Elevator film 1 @-10,clear,0
+Elevator film 1 @-8,clear,0
+Elevator film 1 @-6,clear,0
+Elevator film 1 @-4,clear,0
+Elevator film 1 @-2,clear,0
+Elevator film 1 @2,clear,0
+Elevator film 1 @4,clear,0
+Elevator film 1 @6,clear,0
+Elevator film 1 @8,clear,0
+Elevator film 1 @10,clear,0
+Elevator film 1 @12,clear,0
+Elevator film 1 @12.49,clear,0
+Rudder film -1 @-12.7,clear,0
+Rudder film -1 @-12,clear,0
+Rudder film -1 @-10,clear,0
+Rudder film -1 @-8,clear,0
+Rudder film -1 @-6,clear,0
+Rudder film -1 @-4,clear,0
+Rudder film -1 @-2,clear,0
+Rudder film -1 @2,clear,0
+Rudder film -1 @4,clear,0
+Rudder film -1 @6,clear,0
+Rudder film -1 @8,clear,0
+Rudder film -1 @10,clear,0
+Rudder film -1 @12,clear,0
+Rudder film -1 @13,clear,0
+Elevator film -1 @-12.49,clear,0
+Elevator film -1 @-12,clear,0
+Elevator film -1 @-10,clear,0
+Elevator film -1 @-8,clear,0
+Elevator film -1 @-6,clear,0
+Elevator film -1 @-4,clear,0
+Elevator film -1 @-2,clear,0
+Elevator film -1 @2,clear,0
+Elevator film -1 @4,clear,0
+Elevator film -1 @6,clear,0
+Elevator film -1 @8,clear,0
+Elevator film -1 @10,clear,0
+Elevator film -1 @12,clear,0
+Elevator film -1 @12.49,clear,0
+M4 Elevator @-12.49,clear,0
+M4 Elevator @-12,clear,0
+M4 Elevator @-10,clear,0
+M4 Elevator @-8,clear,0
+M4 Elevator @-6,clear,0
+M4 Elevator @-4,clear,0
+M4 Elevator @-2,clear,0
+M4 Elevator @2,clear,0
+M4 Elevator @4,clear,0
+M4 Elevator @6,clear,0
+M4 Elevator @8,clear,0
+M4 Elevator @10,clear,0
+M4 Elevator @12,clear,0
+M4 Elevator @12.49,clear,0
+M4 Rudder @-12.7,clear,0
+M4 Rudder @-12,clear,0
+M4 Rudder @-10,clear,0
+M4 Rudder @-8,clear,0
+M4 Rudder @-6,clear,0
+M4 Rudder @-4,clear,0
+M4 Rudder @-2,clear,0
+M4 Rudder @2,clear,0
+M4 Rudder @4,clear,0
+M4 Rudder @6,clear,0
+M4 Rudder @8,clear,0
+M4 Rudder @10,clear,0
+M4 Rudder @12,clear,0
+M4 Rudder @13,clear,0

@@ -1,0 +1,19 @@
+<!doctype html><meta charset="utf-8"><title>R7 M4 | Pushrod fit</title>
+<style>body{font:17px system-ui;color:#102f40;margin:6%;max-width:1050px}td,th{padding:12px;text-align:left;border-bottom:1px solid #acc}input{width:7em;padding:7px}output,h1{color:#006758}button{padding:10px;margin-top:20px}@media print{button{display:none}}</style>
+<h1>R7 M4 · Pushrod fit</h1><p>All dimensions in mm. Center each servo and hold its surface at neutral. Measure the installed pin spacing. Set the adjuster midway within its permitted engagement. Enter distances A and B along the rod from each pivot center to the inserted rod tip.</p>
+<table><thead><tr><th>Run<th>CAD centers<th>Actual centers<th>A · servo<th>B · horn<th>Cut length</tr></thead><tbody id="rods"></tbody></table>
+<p>Cut length = actual centers − A − B. Check each against the 1:1 gauge and the aircraft. This calculation does not check hardware strength, fit or engagement. Print before closing to retain measurements.</p><button onclick="print()">Print record</button>
+<script>
+function result(values){
+ if(values.some(x=>x.trim()===''||!Number.isFinite(+x)||+x<0)) return 'Measure';
+ const [c,a,b]=values.map(Number);
+ return c>a+b?(c-a-b).toFixed(2)+' mm':'Check inputs';
+}
+for(const [run,span] of [['Port',68.5],['Starboard',68.5],['Elevator',419.7125],['Rudder',426.1139]]){
+ const row=document.getElementById('rods').insertRow();
+ row.insertCell().textContent=run;row.insertCell().textContent=span;
+ for(const label of ['Centers','A','B'])row.insertCell().innerHTML='<input aria-label="'+run+' '+label+'" type="number" min="0" step="any">';
+ const out=row.insertCell();out.innerHTML='<output>Measure</output>';
+ row.oninput=()=>out.firstChild.textContent=result([...row.querySelectorAll('input')].map(i=>i.value));
+}
+</script>

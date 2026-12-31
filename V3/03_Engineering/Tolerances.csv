@@ -1,0 +1,16 @@
+﻿Interface,Nominal mm,Adverse stack mm,Remaining mm,Action
+Elevator guide,0.453,0.2,0.253,Gauge center and diameters
+Rudder guide,0.4061,0.2,0.2061,Gauge center and diameters
+Elevator guide hand set,0.453,0.55,-0.097,Reject unguided layout
+Rudder guide hand set,0.4061,0.55,-0.1439,Reject unguided layout
+M4 bolt radial,0.15,0.3,-0.15,Transfer drill clamped stack
+M4 paired transfer,0.15,0.1,0.05,Verify with actual fastener
+Tail wheel pin radial,0.05,0.04,0.01,Match bore both cheeks
+Tab thickness total,0.05,0.07,-0.02,Fit to actual tab on scrap
+Fold pocket depth,0.1,0.07,0.03,Check flush with straightedge
+Wing LE projection,2.2051,0.45,1.7551,Full manual sweep
+Elevator LE projection,1.8001,0.45,1.3501,Full manual sweep
+Rudder LE projection,1.7713,0.45,1.3213,Full manual sweep
+Hatch side nominal,0,0.30000000000000004,-0.3,"Fit to cured cabin, leave 0.25 each side"
+Pack removal X per end,7,1.0,6,Check actual plug and strap
+Aileron film shaft radial,1,0.4,0.6,Gauge shaft opening

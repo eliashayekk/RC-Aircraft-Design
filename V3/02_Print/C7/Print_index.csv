@@ -1,0 +1,177 @@
+Code,Print file,Page,Stock sheet,Left mm,Bottom mm,Description
+ALPa,02_Whole_A3.pdf,1,3,3.0,3,Port aileron
+ALPb,02_Whole_A3.pdf,1,3,3.0,59,Port aileron
+ALPc,02_Whole_A3.pdf,1,3,3.0,115,Port aileron
+ALSa,02_Whole_A3.pdf,2,3,300.8,3,Starboard aileron
+ALSb,02_Whole_A3.pdf,2,3,300.8,59,Starboard aileron
+ALSc,02_Whole_A3.pdf,2,3,300.8,115,Starboard aileron
+BCa,02_Whole_A4.pdf,5,7,3.0,51.0,Boom closeout
+BCb,02_Whole_A4.pdf,5,7,55.0,51.0,Boom closeout
+BT,02_Whole_A2.pdf,1,3,3,171,Boom floor
+ELa,02_Whole_A2.pdf,1,5,3,1.49,Elevator
+ELb,02_Whole_A2.pdf,1,5,3,36.99,Elevator
+ELc,02_Whole_A2.pdf,1,5,3,72.49000000000001,Elevator
+FL,02_Whole_A3.pdf,1,3,3,227,Floor relieved
+FSP,02_Whole_A1.pdf,1,1,3,3,Port side
+FSS,02_Whole_A1.pdf,1,2,3,3,Starboard side
+FXP,02_Whole_A4.pdf,1,1,133,87,Port fixed edge
+FXS,02_Whole_A4.pdf,5,2,133,87,Starboard fixed edge
+GPa,02_Whole_A4.pdf,6,6,604.92,34.84,Port fin gusset
+GPb,02_Whole_A4.pdf,1,6,629.92,34.84,Port fin gusset
+GSa,02_Whole_A4.pdf,1,6,654.92,34.84,Starboard fin gusset
+GSb,02_Whole_A4.pdf,1,6,679.92,34.84,Starboard fin gusset
+HA,02_Whole_A4.pdf,2,3,399,171,Hatch
+HP10,02_Whole_A4.pdf,7,1,415,76,Port hinge closeout 10
+HP5,02_Whole_A4.pdf,5,1,133,76,Port hinge closeout 5
+HP6,02_Whole_A4.pdf,3,1,175,76,Port hinge closeout 6
+HP7,02_Whole_A4.pdf,9,1,235,76,Port hinge closeout 7
+HP8,02_Whole_A4.pdf,9,1,295,76,Port hinge closeout 8
+HP9,02_Whole_A4.pdf,7,1,355,76,Port hinge closeout 9
+HS10,02_Whole_A4.pdf,7,2,415,76,Starboard hinge closeout 10
+HS5,02_Whole_A4.pdf,7,2,133,76,Starboard hinge closeout 5
+HS6,02_Whole_A4.pdf,7,2,175,76,Starboard hinge closeout 6
+HS7,02_Whole_A4.pdf,8,2,235,76,Starboard hinge closeout 7
+HS8,02_Whole_A4.pdf,8,2,295,76,Starboard hinge closeout 8
+HS9,02_Whole_A4.pdf,8,2,355,76,Starboard hinge closeout 9
+NSPa,02_Whole_A1.pdf,1,7,3.0,3.0,Port nose
+NSPb,02_Whole_A1.pdf,1,7,3.0,11.0,Port nose
+NSPc,02_Whole_A1.pdf,1,7,3.0,19.0,Port nose
+NSSa,02_Whole_A1.pdf,1,7,3.0,27.0,Starboard nose
+NSSb,02_Whole_A1.pdf,1,7,3.0,35.0,Starboard nose
+NSSc,02_Whole_A1.pdf,1,7,3.0,43.0,Starboard nose
+P0A,02_Whole_A4.pdf,4,6,435.0,47.0,Port rib 0 section 1
+P0F,02_Whole_A4.pdf,7,6,604.92,3.0,Port rib 0 section 2
+P10A,02_Whole_A4.pdf,4,1,887,67,Port rib 10 section 1
+P10F,02_Whole_A4.pdf,6,4,73,66,Port rib 10 section 2
+P1A,02_Whole_A4.pdf,4,1,461,68,Port rib 1 section 1
+P1F,02_Whole_A4.pdf,7,1,711,35,Port rib 1 section 2
+P2A,02_Whole_A4.pdf,4,1,621,68,Port rib 2 section 1
+P2F,02_Whole_A4.pdf,7,4,869,35,Port rib 2 section 2
+P3A,02_Whole_A4.pdf,3,4,332,3,Port rib 3 section 1
+P3F,02_Whole_A4.pdf,7,4,799,35,Port rib 3 section 2
+P4A,02_Whole_A4.pdf,3,4,495,3,Port rib 4 section 1
+P4F,02_Whole_A4.pdf,6,4,563,66,Port rib 4 section 2
+P5A,02_Whole_A4.pdf,1,1,782,3,Port rib 5 section 1
+P5F,02_Whole_A4.pdf,4,4,659,3,Port rib 5 section 2
+P6A,02_Whole_A4.pdf,2,1,887,3,Port rib 6 section 1
+P6F,02_Whole_A4.pdf,6,4,729,3,Port rib 6 section 2
+P7A,02_Whole_A4.pdf,4,1,782,35,Port rib 7 section 1
+P7F,02_Whole_A4.pdf,6,4,799,3,Port rib 7 section 2
+P8A,02_Whole_A4.pdf,1,1,887,35,Port rib 8 section 1
+P8F,02_Whole_A4.pdf,6,4,869,3,Port rib 8 section 2
+P9A,02_Whole_A4.pdf,3,1,782,67,Port rib 9 section 1
+P9F,02_Whole_A4.pdf,6,4,659,35,Port rib 9 section 2
+RSPa,02_Whole_A1.pdf,1,6,3.0,3.0,Port rear spar
+RSPb,02_Whole_A1.pdf,1,6,3.0,14.0,Port rear spar
+RSSa,02_Whole_A1.pdf,1,6,3.0,25.0,Starboard rear spar
+RSSb,02_Whole_A1.pdf,1,6,3.0,36.0,Starboard rear spar
+RUa,02_Whole_A4.pdf,1,5,3,199.99,Rudder
+RUb,02_Whole_A4.pdf,1,5,165,199.99,Rudder
+RUc,02_Whole_A4.pdf,2,5,327,199.99,Rudder
+S0A,02_Whole_A4.pdf,5,6,594.15,47.0,Starboard rib 0 section 1
+S0F,02_Whole_A4.pdf,7,6,671.03,3.0,Starboard rib 0 section 2
+S10A,02_Whole_A4.pdf,3,2,887,67,Starboard rib 10 section 1
+S10F,02_Whole_A4.pdf,6,4,493,66,Starboard rib 10 section 2
+S1A,02_Whole_A4.pdf,3,2,461,68,Starboard rib 1 section 1
+S1F,02_Whole_A4.pdf,7,2,711,35,Starboard rib 1 section 2
+S2A,02_Whole_A4.pdf,4,2,621,68,Starboard rib 2 section 1
+S2F,02_Whole_A4.pdf,7,4,3,66,Starboard rib 2 section 2
+S3A,02_Whole_A4.pdf,4,4,332,35,Starboard rib 3 section 1
+S3F,02_Whole_A4.pdf,7,4,729,35,Starboard rib 3 section 2
+S4A,02_Whole_A4.pdf,3,4,495,35,Starboard rib 4 section 1
+S4F,02_Whole_A4.pdf,7,4,633,66,Starboard rib 4 section 2
+S5A,02_Whole_A4.pdf,3,2,782,3,Starboard rib 5 section 1
+S5F,02_Whole_A4.pdf,6,4,143,66,Starboard rib 5 section 2
+S6A,02_Whole_A4.pdf,1,2,887,3,Starboard rib 6 section 1
+S6F,02_Whole_A4.pdf,6,4,213,66,Starboard rib 6 section 2
+S7A,02_Whole_A4.pdf,4,2,782,35,Starboard rib 7 section 1
+S7F,02_Whole_A4.pdf,6,4,283,66,Starboard rib 7 section 2
+S8A,02_Whole_A4.pdf,4,2,887,35,Starboard rib 8 section 1
+S8F,02_Whole_A4.pdf,6,4,353,66,Starboard rib 8 section 2
+S9A,02_Whole_A4.pdf,3,2,782,67,Starboard rib 9 section 1
+S9F,02_Whole_A4.pdf,6,4,423,66,Starboard rib 9 section 2
+SDa,02_Whole_A4.pdf,2,6,111.0,47.0,Stabilizer saddle
+SDb,02_Whole_A4.pdf,3,6,327.0,47.0,Stabilizer saddle
+SDc,02_Whole_A4.pdf,2,6,219.0,47.0,Stabilizer saddle
+SDd,02_Whole_A4.pdf,2,6,3.0,47.0,Stabilizer saddle
+T10a,02_Whole_A4.pdf,8,5,508,110,Stab rib 10
+T10b,02_Whole_A4.pdf,9,5,508,137,Stab rib 10
+T11a,02_Whole_A4.pdf,9,5,508,164,Stab rib 11
+T11b,02_Whole_A4.pdf,9,5,508,191,Stab rib 11
+T1a,02_Whole_A4.pdf,9,5,3,285.49,Stab rib 1
+T1b,02_Whole_A4.pdf,9,5,283,285.49,Stab rib 1
+T2a,02_Whole_A4.pdf,9,5,93,285.49,Stab rib 2
+T2b,02_Whole_A4.pdf,9,5,383,272.49,Stab rib 2
+T3a,02_Whole_A4.pdf,8,5,508,92,Stab rib 3
+T3b,02_Whole_A4.pdf,8,5,508,119,Stab rib 3
+T4a,02_Whole_A4.pdf,9,5,508,146,Stab rib 4
+T4b,02_Whole_A4.pdf,9,5,508,173,Stab rib 4
+T5a,02_Whole_A4.pdf,9,5,508,200,Stab rib 5
+T5b,02_Whole_A4.pdf,8,5,508,101,Stab rib 5
+T6a,02_Whole_A4.pdf,9,5,508,128,Stab rib 6
+T6b,02_Whole_A4.pdf,9,5,508,155,Stab rib 6
+T7a,02_Whole_A4.pdf,9,5,508,182,Stab rib 7
+T7b,02_Whole_A4.pdf,9,5,508,209,Stab rib 7
+T8a,02_Whole_A4.pdf,9,5,508,218,Stab rib 8
+T8b,02_Whole_A4.pdf,9,5,508,227,Stab rib 8
+T9a,02_Whole_A4.pdf,9,5,508,236,Stab rib 9
+T9b,02_Whole_A4.pdf,9,5,193,285.49,Stab rib 9
+TEPa,02_Whole_A4.pdf,5,3,399,227,Port tip edge
+TEPb,02_Whole_A4.pdf,2,3,441,227,Port tip edge
+TEPc,02_Whole_A4.pdf,6,3,483,227,Port tip edge
+TESa,02_Whole_A4.pdf,5,3,525,227,Starboard tip edge
+TESb,02_Whole_A4.pdf,5,4,245,3,Starboard tip edge
+TESc,02_Whole_A4.pdf,5,4,287,3,Starboard tip edge
+THa,02_Whole_A2.pdf,1,5,3,153.99,Stab hinge rail
+THb,02_Whole_A2.pdf,1,5,3,165.49,Stab hinge rail
+THc,02_Whole_A2.pdf,1,5,3,176.99,Stab hinge rail
+THd,02_Whole_A2.pdf,1,5,3,188.49,Stab hinge rail
+TLa,02_Whole_A2.pdf,1,5,3,107.99000000000001,Stab leading rail
+TLb,02_Whole_A2.pdf,1,5,3,119.49000000000001,Stab leading rail
+TLc,02_Whole_A2.pdf,1,5,3,130.99,Stab leading rail
+TLd,02_Whole_A2.pdf,1,5,3,142.49,Stab leading rail
+V0a,02_Whole_A4.pdf,8,5,473,272.49,Fin rib 0
+V0b,02_Whole_A4.pdf,8,5,383,281.49,Fin rib 0
+V0c,02_Whole_A4.pdf,8,5,473,281.49,Fin rib 0
+V1a,02_Whole_A4.pdf,8,5,383,290.49,Fin rib 1
+V1b,02_Whole_A4.pdf,8,5,473,290.49,Fin rib 1
+V1c,02_Whole_A4.pdf,3,5,508,2,Fin rib 1
+V2a,02_Whole_A4.pdf,2,5,508,11,Fin rib 2
+V2b,02_Whole_A4.pdf,6,5,508,20,Fin rib 2
+V2c,02_Whole_A4.pdf,6,5,508,29,Fin rib 2
+V3a,02_Whole_A4.pdf,6,5,508,38,Fin rib 3
+V3b,02_Whole_A4.pdf,6,5,508,47,Fin rib 3
+V3c,02_Whole_A4.pdf,7,5,508,56,Fin rib 3
+V4a,02_Whole_A4.pdf,7,5,508,65,Fin rib 4
+V4b,02_Whole_A4.pdf,8,5,508,74,Fin rib 4
+V4c,02_Whole_A4.pdf,8,5,508,83,Fin rib 4
+VHa,02_Whole_A4.pdf,5,5,193,259.49,Fin hinge rail
+VHb,02_Whole_A4.pdf,5,5,383,246.49,Fin hinge rail
+VHc,02_Whole_A4.pdf,5,5,383,259.49,Fin hinge rail
+VHd,02_Whole_A4.pdf,5,5,193,272.49,Fin hinge rail
+VLa,02_Whole_A4.pdf,5,5,3,246.49,Fin leading rail
+VLb,02_Whole_A4.pdf,5,5,3,259.49,Fin leading rail
+VLc,02_Whole_A4.pdf,5,5,3,272.49,Fin leading rail
+VLd,02_Whole_A4.pdf,5,5,193,246.49,Fin leading rail
+W01,02_Whole_A4.pdf,8,7,664.93,3.0,Web trial 1
+W02,02_Whole_A4.pdf,7,6,753.3,3.0,Web trial 2
+W03,02_Whole_A4.pdf,7,6,773.3,3.0,Web trial 3
+W04,02_Whole_A4.pdf,7,6,793.3,3.0,Web trial 4
+W05,02_Whole_A4.pdf,7,6,813.3,3.0,Web trial 5
+W06,02_Whole_A4.pdf,7,6,833.3,3.0,Web trial 6
+W07,02_Whole_A4.pdf,7,6,853.3,3.0,Web trial 7
+W08,02_Whole_A4.pdf,6,6,873.3,3.0,Web trial 8
+W09,02_Whole_A4.pdf,6,6,893.3,3.0,Web trial 9
+W10,02_Whole_A4.pdf,8,6,913.3,3.0,Web trial 10
+W11,02_Whole_A4.pdf,8,6,933.3,3.0,Web trial 11
+W12,02_Whole_A4.pdf,8,6,953.3,3.0,Web trial 12
+W13,02_Whole_A4.pdf,8,6,973.3,3.0,Web trial 13
+W14,02_Whole_A4.pdf,8,7,604.93,3.0,Web trial 14
+W15,02_Whole_A4.pdf,8,7,624.93,3.0,Web trial 15
+W16,02_Whole_A4.pdf,8,7,644.93,3.0,Web trial 16
+W17,02_Whole_A4.pdf,8,7,684.93,3.0,Web trial 17
+WS,02_Whole_A4.pdf,1,4,3,3,Wing seat
+X734a,02_Whole_A4.pdf,2,1,403,86.9,Saddle link 734
+X734b,02_Whole_A4.pdf,2,2,403,86.9,Saddle link 734
+X798a,02_Whole_A4.pdf,2,1,403,92.9,Saddle link 798
+X798b,02_Whole_A4.pdf,2,2,403,92.9,Saddle link 798

@@ -1,0 +1,17 @@
+part,g,x,density
+Cap extra 1 265 17,0.2268,265.75,420
+Dihedral brace 1,7.1278944,266.5,550
+Cap extra 1 265 -4,0.2268,265.75,420
+Cap extra 1 257 17,0.2268,258.25,420
+Cap extra 1 257 -4,0.2268,258.25,420
+Starboard lower cap,4.536,262,420
+Cap extra -1 265 17,0.2268,265.75,420
+Cap extra -1 265 -4,0.2268,265.75,420
+Cap extra -1 257 17,0.2268,258.25,420
+Cap extra -1 257 -4,0.2268,258.25,420
+Brace extra 255,2.376,255.5,550
+Port upper cap,4.536,262,420
+Brace extra 268,2.376,268.5,550
+Port lower cap,4.536,262,420
+Starboard upper cap,4.536,262,420
+Dihedral brace 0,7.1278944,257.5,550

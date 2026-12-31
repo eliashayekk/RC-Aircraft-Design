@@ -1,0 +1,341 @@
+View,Body,Part
+V02,Firewall,R7C_CabinJoint-1
+V02,Firewall doubler -1,R7C_CabinJoint-1
+V02,Firewall doubler 1,R7C_CabinJoint-1
+V02,Mount3,R7C_CabinJoint-1
+V02,Hub3,R7C_CabinJoint-1
+V02,Bell3,R7C_CabinJoint-1
+V02,Stator3,R7C_CabinJoint-1
+V02,Shaft3,R7C_CabinJoint-1
+V02,Pack tray,R7C_CabinJoint-1
+V03,Wing seat,R7C_CabinJoint-1
+V03,Front retention block,R7C_CabinJoint-1
+V03,Rear retention block,R7C_CabinJoint-1
+V03,Wing support 1,R7C_CabinJoint-1
+V03,Wing support -1,R7C_CabinJoint-1
+V03,Pickup 417 10,R7C_PickupFit-1
+V03,Pickup 417 -10,R7C_PickupFit-1
+V03,Pickup 207 10,R7C_PickupFit-1
+V03,Pickup 207 -10,R7C_PickupFit-1
+V03,Head 417 10,R7C_PickupFit-1
+V03,M4 207 -10,R7C_PickupFit-1
+V03,M4 207 10,R7C_PickupFit-1
+V03,Head 207 -10,R7C_PickupFit-1
+V03,M4 417 -10,R7C_PickupFit-1
+V03,Head 207 10,R7C_PickupFit-1
+V03,M4 417 10,R7C_PickupFit-1
+V03,Head 417 -10,R7C_PickupFit-1
+V03,Washer 417 -10,R7C_PickupFit-1
+V03,Nut 417 10,R7C_PickupFit-1
+V03,Washer 207 -10,R7C_PickupFit-1
+V03,Nut 207 10,R7C_PickupFit-1
+V03,Washer 417 10,R7C_PickupFit-1
+V03,Washer 207 10,R7C_PickupFit-1
+V03,Nut 417 -10,R7C_PickupFit-1
+V03,Nut 207 -10,R7C_PickupFit-1
+V04,C Boom floor,R7C_CabinJoint-1
+V04,Roof,R7C_CabinJoint-1
+V04,Boom closeout,R7C_CabinJoint-1
+V04,Saddle link 798,R7C_CabinJoint-1
+V04,Saddle link 734,R7C_CabinJoint-1
+V04,Stabilizer saddle,R7C_CabinJoint-1
+V05,Stab rib 3,R7C_CabinJoint-1
+V05,Stab rib 2,R7C_CabinJoint-1
+V05,Stab rib 11,R7C_CabinJoint-1
+V05,Stab rib 10,R7C_CabinJoint-1
+V05,Stab rib 1,R7C_CabinJoint-1
+V05,Stab rib 6,R7C_CabinJoint-1
+V05,Stab rib 9,R7C_CabinJoint-1
+V05,Stab rib 5,R7C_CabinJoint-1
+V05,Stab rib 8,R7C_CabinJoint-1
+V05,Stab rib 4,R7C_CabinJoint-1
+V05,Stab rib 7,R7C_CabinJoint-1
+V05,Stab leading rail,R7C_CabinJoint-1
+V05,Stab hinge rail,R7C_CabinJoint-1
+V05,Elevator,R7C_CabinJoint-1
+V06,Fin crown,R7C_CabinJoint-1
+V06,Fin rib 4,R7C_CabinJoint-1
+V06,Fin rib 3,R7C_CabinJoint-1
+V06,Fin rib 2,R7C_CabinJoint-1
+V06,Fin rib 1,R7C_CabinJoint-1
+V06,Fin rib 0,R7C_CabinJoint-1
+V06,Fin leading rail,R7C_CabinJoint-1
+V06,Fin hinge rail,R7C_CabinJoint-1
+V06,Rudder,R7C_CabinJoint-1
+V06,Fin gusset 1,R7C_CabinJoint-1
+V06,Fin gusset -1,R7C_CabinJoint-1
+V08,Port rib 0 section 2,R7C_Center160-1
+V08,Port rib 0 section 1,R7C_Center160-1
+V08,Starboard rib 0 section 2,R7C_Center160-1
+V08,Starboard rib 0 section 1,R7C_Center160-1
+V08,Port doubler,R7C_AftPly-1
+V08,Starboard doubler,R7C_AftPly-1
+V09,Starboard rib 0 section 2,R7C_Center160-1
+V09,Starboard rib 0 section 1,R7C_Center160-1
+V09,Starboard rib 1 section 1,R7C_WingOuter-1
+V09,Starboard rib 3 section 2,R7C_WingOuter-1
+V09,Starboard rib 3 section 1,R7C_WingOuter-1
+V09,Starboard rib 1 section 2,R7C_WingOuter-1
+V09,Starboard rib 9 section 1,R7C_WingOuter-1
+V09,Starboard rib 4 section 2,R7C_WingOuter-1
+V09,Starboard rib 4 section 1,R7C_WingOuter-1
+V09,Starboard rib 8 section 1,R7C_WingOuter-1
+V09,Starboard rib 2 section 2,R7C_WingOuter-1
+V09,Starboard rib 7 section 1,R7C_WingOuter-1
+V09,Starboard rib 2 section 1,R7C_WingOuter-1
+V09,Starboard rib 6 section 1,R7C_WingOuter-1
+V09,Starboard rib 5 section 1,R7C_WingOuter-1
+V09,Starboard rib 9 section 2,R7C_WingOuter-1
+V09,Starboard rib 8 section 2,R7C_WingOuter-1
+V09,Starboard rib 10 section 2,R7C_WingOuter-1
+V09,Starboard rib 5 section 2,R7C_WingOuter-1
+V09,Starboard rib 7 section 2,R7C_WingOuter-1
+V09,Starboard rib 6 section 2,R7C_WingOuter-1
+V09,Starboard rib 10 section 1,R7C_WingOuter-1
+V09,Starboard nose,R7C_WingOuter-1
+V09,Starboard rear,R7C_WingOuter-1
+V09,Starboard hinge 5,R7C_WingOuter-1
+V09,Starboard hinge 10,R7C_WingOuter-1
+V09,Starboard hinge 9,R7C_WingOuter-1
+V09,Starboard hinge 8,R7C_WingOuter-1
+V09,Starboard fixed edge,R7C_WingOuter-1
+V09,Starboard hinge 7,R7C_WingOuter-1
+V09,Starboard hinge 6,R7C_WingOuter-1
+V09,Starboard servo,R7C_WingOuter-1
+V09,Aileron 1,R7C_Roll34-1
+V10,Port rib 0 section 2,R7C_Center160-1
+V10,Port rib 0 section 1,R7C_Center160-1
+V10,Port rib 9 section 2,R7C_WingOuter-1
+V10,Port rib 10 section 2,R7C_WingOuter-1
+V10,Port rib 8 section 2,R7C_WingOuter-1
+V10,Port rib 5 section 2,R7C_WingOuter-1
+V10,Port rib 7 section 2,R7C_WingOuter-1
+V10,Port rib 6 section 2,R7C_WingOuter-1
+V10,Port rib 10 section 1,R7C_WingOuter-1
+V10,Port rib 3 section 2,R7C_WingOuter-1
+V10,Port rib 1 section 1,R7C_WingOuter-1
+V10,Port rib 3 section 1,R7C_WingOuter-1
+V10,Port rib 1 section 2,R7C_WingOuter-1
+V10,Port rib 9 section 1,R7C_WingOuter-1
+V10,Port rib 4 section 2,R7C_WingOuter-1
+V10,Port rib 4 section 1,R7C_WingOuter-1
+V10,Port rib 8 section 1,R7C_WingOuter-1
+V10,Port rib 2 section 2,R7C_WingOuter-1
+V10,Port rib 2 section 1,R7C_WingOuter-1
+V10,Port rib 7 section 1,R7C_WingOuter-1
+V10,Port rib 6 section 1,R7C_WingOuter-1
+V10,Port rib 5 section 1,R7C_WingOuter-1
+V10,Port nose,R7C_WingOuter-1
+V10,Port rear,R7C_WingOuter-1
+V10,Port fixed edge,R7C_WingOuter-1
+V10,Port hinge 7,R7C_WingOuter-1
+V10,Port hinge 6,R7C_WingOuter-1
+V10,Port hinge 5,R7C_WingOuter-1
+V10,Port hinge 10,R7C_WingOuter-1
+V10,Port hinge 9,R7C_WingOuter-1
+V10,Port hinge 8,R7C_WingOuter-1
+V10,Port servo,R7C_WingOuter-1
+V10,Aileron -1,R7C_Roll34-1
+V11,R2 tapered spring,R7C_CabinJoint-1
+V11,Main mount drilled,R7C_CabinJoint-1
+V11,Saddle keeper,R7C_CabinJoint-1
+V11,Axle seat -1,R7C_CabinJoint-1
+V11,Axle -1,R7C_CabinJoint-1
+V11,Axle seat 1,R7C_CabinJoint-1
+V11,Axle 1,R7C_CabinJoint-1
+V11,Main wheel 1,R7C_CabinJoint-1
+V11,Main wheel -1,R7C_CabinJoint-1
+V12,Tail mount,R7C_CabinJoint-1
+V12,C Tail fork 5,R7C_CabinJoint-1
+V12,C Tail fork -7,R7C_CabinJoint-1
+V12,Tail wheel,R7C_CabinJoint-1
+V12,C Tail pin,R7C_CabinJoint-1
+V12,C Stop -1,R7C_CabinJoint-1
+V12,C Stop 1,R7C_CabinJoint-1
+V13,C Floor relieved,R7C_CabinJoint-1
+V13,Pack tray,R7C_CabinJoint-1
+V13,R4 Battery 3S,R7C_CabinJoint-1
+V13,ESC wrap,R7C_CabinJoint-1
+V13,ESC board,R7C_CabinJoint-1
+V13,R4 Starboard tail servo,R7C_CabinJoint-1
+V13,R4 Receiver,R7C_CabinJoint-1
+V13,R4 Port tail servo,R7C_CabinJoint-1
+V13,R4 Gyroscope,R7C_CabinJoint-1
+V13,Hatch,R7C_CabinJoint-1
+V14,C Boom floor,R7C_CabinJoint-1
+V14,Starboard side,R7C_CabinJoint-1
+V14,Wing seat,R7C_CabinJoint-1
+V14,C Floor relieved,R7C_CabinJoint-1
+V14,Firewall,R7C_CabinJoint-1
+V14,Roof,R7C_CabinJoint-1
+V14,Port side,R7C_CabinJoint-1
+V14,Stabilizer saddle,R7C_CabinJoint-1
+V14,C Web W11,R7C_Root7-1
+V14,C Web W03,R7C_Root7-1
+V14,C Web W12,R7C_Root7-1
+V14,Upper continuous,R7C_Root7-1
+V14,C Web W04,R7C_Root7-1
+V14,C Web W13,R7C_Root7-1
+V14,C Web W05,R7C_Root7-1
+V14,C Web W14,R7C_Root7-1
+V14,C Web W06,R7C_Root7-1
+V14,C Web W15,R7C_Root7-1
+V14,C Web W07,R7C_Root7-1
+V14,C Web W16,R7C_Root7-1
+V14,C Web W08,R7C_Root7-1
+V14,C Web W17,R7C_Root7-1
+V14,C Web W09,R7C_Root7-1
+V14,C Web W01,R7C_Root7-1
+V14,C Web W10,R7C_Root7-1
+V14,Lower continuous,R7C_Root7-1
+V14,C Web W02,R7C_Root7-1
+V14,Starboard rib 0 section 2,R7C_Center160-1
+V14,Starboard rib 0 section 1,R7C_Center160-1
+V14,Port rib 0 section 2,R7C_Center160-1
+V14,Port rib 0 section 1,R7C_Center160-1
+V14,Aileron -1,R7C_Roll34-1
+V14,Aileron 1,R7C_Roll34-1
+V14,Stab nose,R7C_CabinJoint-1
+V14,Fin nose,R7C_CabinJoint-1
+V14,Port rib 9 section 2,R7C_WingOuter-1
+V14,Starboard rib 1 section 1,R7C_WingOuter-1
+V14,Starboard rib 3 section 2,R7C_WingOuter-1
+V14,Port rib 10 section 2,R7C_WingOuter-1
+V14,Port rib 8 section 2,R7C_WingOuter-1
+V14,Starboard rib 3 section 1,R7C_WingOuter-1
+V14,Starboard rib 1 section 2,R7C_WingOuter-1
+V14,Port rib 5 section 2,R7C_WingOuter-1
+V14,Port rib 7 section 2,R7C_WingOuter-1
+V14,Starboard rear,R7C_WingOuter-1
+V14,Starboard rib 9 section 1,R7C_WingOuter-1
+V14,Starboard rib 4 section 2,R7C_WingOuter-1
+V14,Port rib 6 section 2,R7C_WingOuter-1
+V14,Starboard rib 4 section 1,R7C_WingOuter-1
+V14,Starboard rib 8 section 1,R7C_WingOuter-1
+V14,Port rib 10 section 1,R7C_WingOuter-1
+V14,Starboard rib 2 section 2,R7C_WingOuter-1
+V14,Starboard rib 7 section 1,R7C_WingOuter-1
+V14,Starboard rib 2 section 1,R7C_WingOuter-1
+V14,Port nose,R7C_WingOuter-1
+V14,Starboard rib 6 section 1,R7C_WingOuter-1
+V14,Starboard rib 5 section 1,R7C_WingOuter-1
+V14,Port rib 3 section 2,R7C_WingOuter-1
+V14,Port rib 1 section 1,R7C_WingOuter-1
+V14,Port rib 3 section 1,R7C_WingOuter-1
+V14,Starboard rib 9 section 2,R7C_WingOuter-1
+V14,Port rib 1 section 2,R7C_WingOuter-1
+V14,Starboard rib 8 section 2,R7C_WingOuter-1
+V14,Starboard rib 10 section 2,R7C_WingOuter-1
+V14,Starboard rib 5 section 2,R7C_WingOuter-1
+V14,Port rear,R7C_WingOuter-1
+V14,Port rib 9 section 1,R7C_WingOuter-1
+V14,Starboard rib 7 section 2,R7C_WingOuter-1
+V14,Port rib 4 section 2,R7C_WingOuter-1
+V14,Port rib 4 section 1,R7C_WingOuter-1
+V14,Port rib 8 section 1,R7C_WingOuter-1
+V14,Starboard rib 6 section 2,R7C_WingOuter-1
+V14,Port rib 2 section 2,R7C_WingOuter-1
+V14,Port rib 2 section 1,R7C_WingOuter-1
+V14,Port rib 7 section 1,R7C_WingOuter-1
+V14,Starboard rib 10 section 1,R7C_WingOuter-1
+V14,Port rib 6 section 1,R7C_WingOuter-1
+V14,Port rib 5 section 1,R7C_WingOuter-1
+V14,Starboard nose,R7C_WingOuter-1
+V14,Stab rib 3,R7C_CabinJoint-1
+V14,Stab rib 2,R7C_CabinJoint-1
+V14,Stab rib 11,R7C_CabinJoint-1
+V14,Stab rib 10,R7C_CabinJoint-1
+V14,Stab rib 1,R7C_CabinJoint-1
+V14,Stab rib 6,R7C_CabinJoint-1
+V14,Stab rib 9,R7C_CabinJoint-1
+V14,Stab leading rail,R7C_CabinJoint-1
+V14,Stab rib 5,R7C_CabinJoint-1
+V14,Stab rib 8,R7C_CabinJoint-1
+V14,Stab hinge rail,R7C_CabinJoint-1
+V14,Stab rib 4,R7C_CabinJoint-1
+V14,Stab rib 7,R7C_CabinJoint-1
+V14,Elevator,R7C_CabinJoint-1
+V14,Rudder,R7C_CabinJoint-1
+V14,Fin hinge rail,R7C_CabinJoint-1
+V14,Fin rib 4,R7C_CabinJoint-1
+V14,Fin rib 3,R7C_CabinJoint-1
+V14,Fin rib 2,R7C_CabinJoint-1
+V14,Fin rib 1,R7C_CabinJoint-1
+V14,Fin rib 0,R7C_CabinJoint-1
+V14,Fin leading rail,R7C_CabinJoint-1
+V14,C Tail fork 5,R7C_CabinJoint-1
+V14,R2 tapered spring,R7C_CabinJoint-1
+V14,Main wheel -1,R7C_CabinJoint-1
+V14,C Stop -1,R7C_CabinJoint-1
+V14,C Tail pin,R7C_CabinJoint-1
+V14,C Stop 1,R7C_CabinJoint-1
+V14,Tail wheel,R7C_CabinJoint-1
+V14,Main wheel 1,R7C_CabinJoint-1
+V14,C Tail fork -7,R7C_CabinJoint-1
+V15,C Floor relieved,R7C_CabinJoint-1
+V15,Port side,R7C_CabinJoint-1
+V15,Starboard side,R7C_CabinJoint-1
+V15,Rear former,R7C_CabinJoint-1
+V15,Forward former,R7C_CabinJoint-1
+V16,C Web W11,R7C_Root7-1
+V16,C Web W03,R7C_Root7-1
+V16,C Web W12,R7C_Root7-1
+V16,C Web W04,R7C_Root7-1
+V16,C Web W13,R7C_Root7-1
+V16,C Web W05,R7C_Root7-1
+V16,C Web W14,R7C_Root7-1
+V16,C Web W06,R7C_Root7-1
+V16,C Web W15,R7C_Root7-1
+V16,C Web W07,R7C_Root7-1
+V16,C Web W16,R7C_Root7-1
+V16,C Web W08,R7C_Root7-1
+V16,C Web W17,R7C_Root7-1
+V16,C Web W09,R7C_Root7-1
+V16,C Web W01,R7C_Root7-1
+V16,C Web W10,R7C_Root7-1
+V16,C Web W02,R7C_Root7-1
+V16,Upper continuous,R7C_Root7-1
+V16,Lower continuous,R7C_Root7-1
+V16,Cheek 1,R7C_Root7-1
+V16,Cheek -1,R7C_Root7-1
+V17,Main mount drilled,R7C_CabinJoint-1
+V17,Saddle keeper,R7C_CabinJoint-1
+V17,M2 216 13 washer,R7C_CabinJoint-1
+V17,M2 216 13 nut,R7C_CabinJoint-1
+V17,M2 216 -13 washer,R7C_CabinJoint-1
+V17,M2 216 -13 nut,R7C_CabinJoint-1
+V17,M2 194 13 washer,R7C_CabinJoint-1
+V17,M2 194 13 nut,R7C_CabinJoint-1
+V17,M2 194 -13 washer,R7C_CabinJoint-1
+V17,M2 194 -13 nut,R7C_CabinJoint-1
+V17,M2 216 -13 shank 3,R7C_CabinJoint-1
+V17,M2 216 -13 head 3,R7C_CabinJoint-1
+V17,M2 194 13 shank 3,R7C_CabinJoint-1
+V17,M2 194 13 head 3,R7C_CabinJoint-1
+V17,M2 194 -13 shank 3,R7C_CabinJoint-1
+V17,M2 194 -13 head 3,R7C_CabinJoint-1
+V17,M2 216 13 shank 3,R7C_CabinJoint-1
+V17,M2 216 13 head 3,R7C_CabinJoint-1
+V18,Stabilizer saddle,R7C_CabinJoint-1
+V18,Stab rib 3,R7C_CabinJoint-1
+V18,Stab rib 2,R7C_CabinJoint-1
+V18,Stab rib 11,R7C_CabinJoint-1
+V18,Stab rib 10,R7C_CabinJoint-1
+V18,Stab rib 1,R7C_CabinJoint-1
+V18,Stab rib 6,R7C_CabinJoint-1
+V18,Stab rib 9,R7C_CabinJoint-1
+V18,Stab leading rail,R7C_CabinJoint-1
+V18,Stab rib 5,R7C_CabinJoint-1
+V18,Stab rib 8,R7C_CabinJoint-1
+V18,Stab hinge rail,R7C_CabinJoint-1
+V18,Stab rib 4,R7C_CabinJoint-1
+V18,Stab rib 7,R7C_CabinJoint-1
+V18,Fin hinge rail,R7C_CabinJoint-1
+V18,Fin rib 4,R7C_CabinJoint-1
+V18,Fin rib 3,R7C_CabinJoint-1
+V18,Fin rib 2,R7C_CabinJoint-1
+V18,Fin rib 1,R7C_CabinJoint-1
+V18,Fin rib 0,R7C_CabinJoint-1
+V18,Fin leading rail,R7C_CabinJoint-1
+V18,Fin gusset 1,R7C_CabinJoint-1
+V18,Fin gusset -1,R7C_CabinJoint-1

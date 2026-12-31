@@ -1,0 +1,5 @@
+﻿Run,Channel proposal,Servo X,Y,Z,Horn X,Y,Z,Centers mm,Arm radius,Horn radius,Rod OD,End A allowance,End B allowance,Measured travel,Check
+Port,1,306,-11.6,-308,374.5,-11.6,-308,68.5,8.5,15.1,1.2,,,,OPEN
+Starboard,6,306,-11.6,308,374.5,-11.6,308,68.5,8.5,15.1,1.2,,,,OPEN
+Elevator,2,403,-31,-5,822.25,-13,-13,419.7125,8,18.5,1.5,,,,OPEN
+Rudder,4,409,-33,5,823.25,66,18,426.1139,8,18,1.5,,,,OPEN

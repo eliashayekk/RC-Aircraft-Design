@@ -1,0 +1,49 @@
+Probe,Obstacle,mm3
+Wing 207 -1,clear,0
+Wing 417 -1,clear,0
+Gear 194 -1,clear,0
+Gear 216 -1,clear,0
+Servo -1,clear,0
+Wing 207 1,clear,0
+Wing 417 1,clear,0
+Gear 194 1,clear,0
+Gear 216 1,clear,0
+Servo 1,clear,0
+Battery vertical,ESC lift -1,181.65
+Battery vertical,ESC lift 1,181.65
+Battery vertical,Pack-1_6,86.1755963753089
+Battery vertical,BEC6,61.23956942685
+Battery vertical,ESC wrap,5581.125
+Battery vertical,ESC board,1217.7
+Battery vertical,Cockpit fairing,22201.5
+Battery vertical,Pack-1_3,58.0109637070753
+Battery vertical,Hatch,5289
+Battery vertical,M4 R4 Battery 3S,41518.65
+Battery vertical,Pack1_3,59.7295303263759
+Battery vertical,Phase2_9,24.0813107731424
+Battery vertical,Phase1_9,22.8236314185996
+Battery vertical,BEC3,210.023322874112
+Battery vertical,Phase0_9,24.0813125621011
+Battery vertical,Pack1_6,84.457722781827
+Lift ESC lift -1,ESC lift -1,1453.2
+Lift ESC lift -1,Cockpit fairing,503.909090909091
+Lift ESC lift -1,Hatch,168
+Lift ESC lift 1,ESC lift 1,1453.2
+Lift ESC lift 1,Cockpit fairing,503.909090909091
+Lift ESC lift 1,Hatch,168
+Lift ESC wrap,ESC lift -1,1453.2
+Lift ESC wrap,ESC lift 1,1453.2
+Lift ESC wrap,ESC wrap,6969.6
+Lift ESC wrap,Cockpit fairing,7593.66666666667
+Lift ESC wrap,Hatch,2534.4
+Lift ESC board,ESC lift -1,1453.2
+Lift ESC board,ESC lift 1,1453.2
+Lift ESC board,ESC wrap,6969.6
+Lift ESC board,ESC board,1520.64
+Lift ESC board,Cockpit fairing,7593.66666666667
+Lift ESC board,Hatch,2534.4
+Lift Cockpit fairing,Cockpit fairing,43320
+Lift Hatch,Cockpit fairing,43320
+Lift Hatch,Canopy accent 1,3.39000000000006
+Lift Hatch,Hatch,14300
+Lift Hatch,Canopy accent -1,3.39000000000006

@@ -1,0 +1,81 @@
+Probe,Obstacle,mm3
+Rudder horn @-12.7,clear,0
+Rudder horn @-6.5,clear,0
+Rudder horn @6.5,clear,0
+Rudder horn @13,clear,0
+Rudder pad @-12.7,clear,0
+Rudder pad @-6.5,clear,0
+Rudder pad @6.5,clear,0
+Rudder pad @13,clear,0
+Elevator taper pad @-12.49,clear,0
+Elevator taper pad @-6.25,clear,0
+Elevator taper pad @6.25,clear,0
+Elevator taper pad @12.49,clear,0
+R horn @-16.4,clear,0
+R horn @-8.2,clear,0
+R horn @8.2,clear,0
+R horn @16.4,clear,0
+R pad @-16.4,clear,0
+R pad @-8.2,clear,0
+R pad @8.2,clear,0
+R pad @16.4,clear,0
+L horn @-16.4,clear,0
+L horn @-8.2,clear,0
+L horn @8.2,clear,0
+L horn @16.4,clear,0
+Elevator horn @-12.49,Stabilizer saddle,0.00274831861047721
+Elevator horn @-6.25,clear,0
+Elevator horn @6.25,clear,0
+Elevator horn @12.49,clear,0
+L pad @-16.4,clear,0
+L pad @-8.2,clear,0
+L pad @8.2,clear,0
+L pad @16.4,clear,0
+Film -1 0.94 @-16.4,clear,0
+Film -1 0.94 @-8.2,clear,0
+Film -1 0.94 @8.2,clear,0
+Film -1 0.94 @16.4,clear,0
+Film 1 0.94 @-16.4,clear,0
+Film 1 0.94 @-8.2,clear,0
+Film 1 0.94 @8.2,clear,0
+Film 1 0.94 @16.4,clear,0
+M4 Aileron -1 @-16.4,clear,0
+M4 Aileron -1 @-8.2,clear,0
+M4 Aileron -1 @8.2,clear,0
+M4 Aileron -1 @16.4,clear,0
+Film -1 6 @-16.4,clear,0
+Film -1 6 @-8.2,clear,0
+Film -1 6 @8.2,clear,0
+Film -1 6 @16.4,clear,0
+M4 Aileron 1 @-16.4,clear,0
+M4 Aileron 1 @-8.2,clear,0
+M4 Aileron 1 @8.2,clear,0
+M4 Aileron 1 @16.4,clear,0
+Film 1 6 @-16.4,clear,0
+Film 1 6 @-8.2,clear,0
+Film 1 6 @8.2,clear,0
+Film 1 6 @16.4,clear,0
+Rudder film 1 @-12.7,clear,0
+Rudder film 1 @-6.5,clear,0
+Rudder film 1 @6.5,clear,0
+Rudder film 1 @13,clear,0
+Elevator film 1 @-12.49,clear,0
+Elevator film 1 @-6.25,clear,0
+Elevator film 1 @6.25,clear,0
+Elevator film 1 @12.49,clear,0
+Rudder film -1 @-12.7,clear,0
+Rudder film -1 @-6.5,clear,0
+Rudder film -1 @6.5,clear,0
+Rudder film -1 @13,clear,0
+Elevator film -1 @-12.49,clear,0
+Elevator film -1 @-6.25,clear,0
+Elevator film -1 @6.25,clear,0
+Elevator film -1 @12.49,clear,0
+M4 Elevator @-12.49,clear,0
+M4 Elevator @-6.25,clear,0
+M4 Elevator @6.25,clear,0
+M4 Elevator @12.49,clear,0
+M4 Rudder @-12.7,clear,0
+M4 Rudder @-6.5,clear,0
+M4 Rudder @6.5,clear,0
+M4 Rudder @13,clear,0

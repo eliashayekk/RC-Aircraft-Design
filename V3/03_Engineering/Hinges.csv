@@ -1,0 +1,4 @@
+﻿Surface,Qty,Tab mm x mm,Inset mm,Gap mm,Axis mm,Centers mm
+Ailerons,6,14.35 × 8*,Fold / 4.50,3.00,"X 374.5, Y 3.5","|Z| 280, 395, 530"
+Elevator,4,16 × 8,6.75,2.50,"X 822.25, Y 5.5","Z ±60, ±195"
+Rudder,3,12 × 8,4.75,2.50,"X 823.25, Z 0","Y 40, 105, 170"

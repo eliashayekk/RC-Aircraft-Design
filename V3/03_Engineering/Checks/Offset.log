@@ -1,0 +1,4 @@
+finish MI04_Installation.SLDPRT bodies 48
+regen 0 save True 0 0
+step 0
+png 0

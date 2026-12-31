@@ -1,0 +1,21 @@
+﻿Parameter,Unit,Approved lower,Approved upper,Source and configuration,Measured,Reviewer,Status
+CG from X datum,mm,,,,,,OPEN
+Loaded mass,g,,,,,,OPEN
+Aileron port,mm,,,,,,OPEN
+Aileron starboard,mm,,,,,,OPEN
+Elevator,mm,,,,,,OPEN
+Rudder,mm,,,,,,OPEN
+BEC voltage,V,,,,,,OPEN
+Loaded battery,V,,,,,,OPEN
+Current,A,,,,,,OPEN
+Prop speed,rpm,,,,,,OPEN
+Motor temperature,C,,,,,,OPEN
+Battery temperature,C,,,,,,OPEN
+ESC temperature,C,,,,,,OPEN
+Bench run,s,,,,,,OPEN
+Range,m,,,,,,OPEN
+Static thrust,N,,,,,,OPEN
+Wind and gusts,m per s,,,,,,OPEN
+Flight timer,s,,,,,,OPEN
+Reserve,s,,,,,,OPEN
+Prop clearance,mm,,,,,,OPEN

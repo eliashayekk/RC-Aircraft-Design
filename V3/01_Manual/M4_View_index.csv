@@ -1,0 +1,514 @@
+﻿Step,PDF page,View,Assembly,SolidWorks body,Body drawings page
+1,2,V15,Cabin and rear former,C Floor relieved,59
+1,2,V15,Cabin and rear former,Port side,144
+1,2,V15,Cabin and rear former,Starboard side,176
+1,2,V15,Cabin and rear former,M4 Rear former,116
+1,2,V15,Cabin and rear former,Forward former,90
+2,3,V02,Firewall and motor bay,Firewall,86
+2,3,V02,Firewall and motor bay,Firewall doubler -1,87
+2,3,V02,Firewall and motor bay,Firewall doubler 1,88
+2,3,V02,Firewall and motor bay,Mount3,123
+2,3,V02,Firewall and motor bay,Stator3,177
+2,3,V02,Firewall and motor bay,Hub3,93
+2,3,V02,Firewall and motor bay,Bell3,57
+2,3,V02,Firewall and motor bay,Shaft3,159
+2,3,V02,Firewall and motor bay,Pack tray,124
+3,4,V17,Main gear hardpoints,Main mount drilled,120
+3,4,V17,Main gear hardpoints,Saddle keeper,156
+3,4,V17,Main gear hardpoints,Ply bush 194 -13,140
+3,4,V17,Main gear hardpoints,M2 194 13 nut,101
+3,4,V17,Main gear hardpoints,Ply bush 216 13,143
+3,4,V17,Main gear hardpoints,M2 216 -13 washer,107
+3,4,V17,Main gear hardpoints,M2 194 -13 washer,99
+3,4,V17,Main gear hardpoints,Ply bush 194 13,141
+3,4,V17,Main gear hardpoints,M2 216 -13 nut,105
+3,4,V17,Main gear hardpoints,M2 216 13 washer,111
+3,4,V17,Main gear hardpoints,M2 194 -13 nut,97
+3,4,V17,Main gear hardpoints,Ply bush 216 -13,142
+3,4,V17,Main gear hardpoints,M2 194 13 washer,103
+3,4,V17,Main gear hardpoints,M2 216 13 nut,109
+3,4,V17,Main gear hardpoints,M2 194 -13 shank 3,98
+3,4,V17,Main gear hardpoints,M2 216 -13 head 3,104
+3,4,V17,Main gear hardpoints,M2 216 13 shank 3,110
+3,4,V17,Main gear hardpoints,M2 194 -13 head 3,96
+3,4,V17,Main gear hardpoints,M2 194 13 shank 3,102
+3,4,V17,Main gear hardpoints,M2 216 13 head 3,108
+3,4,V17,Main gear hardpoints,M2 194 13 head 3,100
+3,4,V17,Main gear hardpoints,M2 216 -13 shank 3,106
+4,5,V03,Wing seat and pickups,Wing seat,190
+4,5,V03,Wing seat and pickups,Wing support -1,191
+4,5,V03,Wing seat and pickups,Rear retention block,153
+4,5,V03,Wing seat and pickups,Front retention block,91
+4,5,V03,Wing seat and pickups,Wing support 1,192
+4,5,V03,Wing seat and pickups,Pickup 417 10,212
+4,5,V03,Wing seat and pickups,Pickup 417 -10,211
+4,5,V03,Wing seat and pickups,Pickup 207 10,210
+4,5,V03,Wing seat and pickups,Pickup 207 -10,209
+4,5,V03,Wing seat and pickups,Head 207 -10,197
+4,5,V03,Wing seat and pickups,Head 417 10,200
+4,5,V03,Wing seat and pickups,M4 417 -10,203
+4,5,V03,Wing seat and pickups,Head 207 10,198
+4,5,V03,Wing seat and pickups,M4 207 -10,201
+4,5,V03,Wing seat and pickups,M4 417 10,204
+4,5,V03,Wing seat and pickups,Head 417 -10,199
+4,5,V03,Wing seat and pickups,M4 207 10,202
+4,5,V03,Wing seat and pickups,Washer 207 -10,213
+4,5,V03,Wing seat and pickups,Nut 417 10,208
+4,5,V03,Wing seat and pickups,Nut 207 10,206
+4,5,V03,Wing seat and pickups,Washer 417 10,216
+4,5,V03,Wing seat and pickups,Washer 207 10,214
+4,5,V03,Wing seat and pickups,Nut 417 -10,207
+4,5,V03,Wing seat and pickups,Nut 207 -10,205
+4,5,V03,Wing seat and pickups,Washer 417 -10,215
+5,6,V04,Boom and saddle links,C Boom floor,58
+5,6,V04,Boom and saddle links,M4 Roof,117
+5,6,V04,Boom and saddle links,M4 Boom closeout,112
+5,6,V04,Boom and saddle links,Saddle link 798,158
+5,6,V04,Boom and saddle links,Saddle link 734,157
+5,6,V04,Boom and saddle links,Stabilizer saddle,175
+6,7,V13,Equipment dry layout,C Floor relieved,59
+6,7,V13,Equipment dry layout,Pack tray,124
+6,7,V13,Equipment dry layout,M4 R4 Battery 3S,115
+6,7,V13,Equipment dry layout,ESC board,68
+6,7,V13,Equipment dry layout,ESC wrap,69
+6,7,V13,Equipment dry layout,R4 Receiver,148
+6,7,V13,Equipment dry layout,R4 Port tail servo,147
+6,7,V13,Equipment dry layout,R4 Starboard tail servo,149
+6,7,V13,Equipment dry layout,R4 Gyroscope,146
+6,7,V13,Equipment dry layout,Hatch,92
+7,8,V21,Removable ESC cradle,Hatch,92
+7,8,V21,Removable ESC cradle,ESC lift 1,2
+7,8,V21,Removable ESC cradle,ESC lift -1,1
+7,8,V21,Removable ESC cradle,ESC board,68
+7,8,V21,Removable ESC cradle,ESC wrap,69
+7,8,V21,Removable ESC cradle,M4 R4 Battery 3S,115
+7,8,V21,Removable ESC cradle,Pack tray,124
+7,8,V21,Removable ESC cradle,Cockpit fairing,65
+8,9,V22,Tail servos and receiver,Tail bridge,48
+8,9,V22,Tail servos and receiver,R4 Port tail servo,147
+8,9,V22,Tail servos and receiver,R4 Starboard tail servo,149
+8,9,V22,Tail servos and receiver,L tail shaft,25
+8,9,V22,Tail servos and receiver,R tail shaft,39
+8,9,V22,Tail servos and receiver,L tail arm,24
+8,9,V22,Tail servos and receiver,R tail arm,38
+8,9,V22,Tail servos and receiver,R4 Receiver,148
+8,9,V22,Tail servos and receiver,R4 Gyroscope,146
+9,10,V20,Tail guide alignment,C Boom floor,58
+9,10,V20,Tail guide alignment,Wing support 1,192
+9,10,V20,Tail guide alignment,Elevator support 0,8
+9,10,V20,Tail guide alignment,Rudder support 0,47
+9,10,V20,Tail guide alignment,Elevator support 2,10
+9,10,V20,Tail guide alignment,Elevator support 1,9
+9,10,V20,Tail guide alignment,Elevator sleeve 1,6
+9,10,V20,Tail guide alignment,Elevator sleeve 2,7
+9,10,V20,Tail guide alignment,Elevator sleeve 0,5
+9,10,V20,Tail guide alignment,Rudder sleeve 0,46
+9,10,V20,Tail guide alignment,Elevator rod,4
+9,10,V20,Tail guide alignment,Rudder rod,45
+9,10,V20,Tail guide alignment,M4 Roof,117
+9,10,V20,Tail guide alignment,M4 Boom closeout,112
+9,10,V20,Tail guide alignment,M4 Rear former,116
+10,11,V05,Horizontal stabilizer,Stab rib 3,168
+10,11,V05,Horizontal stabilizer,Stab rib 7,172
+10,11,V05,Horizontal stabilizer,Stab rib 1,164
+10,11,V05,Horizontal stabilizer,Stab rib 6,171
+10,11,V05,Horizontal stabilizer,Stab rib 2,167
+10,11,V05,Horizontal stabilizer,Stab rib 5,170
+10,11,V05,Horizontal stabilizer,Stab rib 9,174
+10,11,V05,Horizontal stabilizer,Stab rib 11,166
+10,11,V05,Horizontal stabilizer,Stab rib 4,169
+10,11,V05,Horizontal stabilizer,Stab rib 8,173
+10,11,V05,Horizontal stabilizer,Stab rib 10,165
+10,11,V05,Horizontal stabilizer,Stab leading rail,162
+10,11,V05,Horizontal stabilizer,M4 Stab hinge rail,119
+10,11,V05,Horizontal stabilizer,M4 Elevator,113
+11,12,V06,Vertical fin,Fin rib 1,82
+11,12,V06,Vertical fin,Fin rib 4,85
+11,12,V06,Vertical fin,Fin rib 0,81
+11,12,V06,Vertical fin,Fin rib 3,84
+11,12,V06,Vertical fin,Fin crown,74
+11,12,V06,Vertical fin,Fin rib 2,83
+11,12,V06,Vertical fin,Fin leading rail,79
+11,12,V06,Vertical fin,M4 Fin hinge rail,114
+11,12,V06,Vertical fin,M4 Rudder,118
+11,12,V06,Vertical fin,Fin gusset 1,78
+11,12,V06,Vertical fin,Fin gusset -1,77
+12,13,V25,Tail hinge lines,M4 Stab hinge rail,119
+12,13,V25,Tail hinge lines,R elevator hinge 1,28
+12,13,V25,Tail hinge lines,L elevator inner -1,15
+12,13,V25,Tail hinge lines,R elevator inner 1,29
+12,13,V25,Tail hinge lines,L elevator hinge -1,14
+12,13,V25,Tail hinge lines,M4 Elevator,113
+12,13,V25,Tail hinge lines,M4 Fin hinge rail,114
+12,13,V25,Tail hinge lines,Rudder pivot 170,43
+12,13,V25,Tail hinge lines,Rudder pivot 105,42
+12,13,V25,Tail hinge lines,Rudder pivot 40,44
+12,13,V25,Tail hinge lines,M4 Rudder,118
+13,14,V23,Tail horn positions,Elevator taper pad,11
+13,14,V23,Tail horn positions,Elevator offset horn,3
+13,14,V23,Tail horn positions,Rudder pad,41
+13,14,V23,Tail horn positions,Rudder horn,40
+14,15,V31,Offset elevator horn,Elevator taper pad,11
+14,15,V31,Offset elevator horn,Elevator offset horn,3
+15,16,V32,Rudder horn and backing,Rudder pad,41
+15,16,V32,Rudder horn and backing,Rudder horn,40
+16,17,V18,Tail alignment,Stabilizer saddle,175
+16,17,V18,Tail alignment,Stab rib 3,168
+16,17,V18,Tail alignment,Stab rib 7,172
+16,17,V18,Tail alignment,Stab rib 1,164
+16,17,V18,Tail alignment,Stab rib 6,171
+16,17,V18,Tail alignment,Stab leading rail,162
+16,17,V18,Tail alignment,Stab rib 2,167
+16,17,V18,Tail alignment,Stab rib 5,170
+16,17,V18,Tail alignment,Stab rib 9,174
+16,17,V18,Tail alignment,Stab rib 11,166
+16,17,V18,Tail alignment,Stab rib 4,169
+16,17,V18,Tail alignment,Stab rib 8,173
+16,17,V18,Tail alignment,M4 Stab hinge rail,119
+16,17,V18,Tail alignment,Stab rib 10,165
+16,17,V18,Tail alignment,Fin rib 1,82
+16,17,V18,Tail alignment,Fin rib 4,85
+16,17,V18,Tail alignment,M4 Fin hinge rail,114
+16,17,V18,Tail alignment,Fin rib 0,81
+16,17,V18,Tail alignment,Fin rib 3,84
+16,17,V18,Tail alignment,Fin rib 2,83
+16,17,V18,Tail alignment,Fin leading rail,79
+16,17,V18,Tail alignment,Fin gusset 1,78
+16,17,V18,Tail alignment,Fin gusset -1,77
+17,18,V16,Full-span spar trial,C Web W16,238
+17,18,V16,Full-span spar trial,C Web W14,236
+17,18,V16,Full-span spar trial,C Web W12,234
+17,18,V16,Full-span spar trial,C Web W10,232
+17,18,V16,Full-span spar trial,C Web W08,230
+17,18,V16,Full-span spar trial,C Web W06,228
+17,18,V16,Full-span spar trial,C Web W04,226
+17,18,V16,Full-span spar trial,C Web W02,224
+17,18,V16,Full-span spar trial,C Web W15,237
+17,18,V16,Full-span spar trial,C Web W13,235
+17,18,V16,Full-span spar trial,C Web W11,233
+17,18,V16,Full-span spar trial,C Web W09,231
+17,18,V16,Full-span spar trial,C Web W07,229
+17,18,V16,Full-span spar trial,C Web W05,227
+17,18,V16,Full-span spar trial,C Web W03,225
+17,18,V16,Full-span spar trial,C Web W01,223
+17,18,V16,Full-span spar trial,C Web W17,239
+17,18,V16,Full-span spar trial,Upper continuous,243
+17,18,V16,Full-span spar trial,Lower continuous,242
+17,18,V16,Full-span spar trial,Cheek 1,241
+17,18,V16,Full-span spar trial,Cheek -1,240
+18,19,V08,Reinforced center ribs,Port rib 0 section 2,194
+18,19,V08,Reinforced center ribs,Port rib 0 section 1,193
+18,19,V08,Reinforced center ribs,Starboard rib 0 section 2,196
+18,19,V08,Reinforced center ribs,Starboard rib 0 section 1,195
+18,19,V08,Reinforced center ribs,Port doubler,49
+18,19,V08,Reinforced center ribs,Starboard doubler,50
+19,20,V30,Root seat and cheeks,Port rib 0 section 2,194
+19,20,V30,Root seat and cheeks,Starboard rib 0 section 2,196
+19,20,V30,Root seat and cheeks,Port rib 0 section 1,193
+19,20,V30,Root seat and cheeks,Starboard rib 0 section 1,195
+19,20,V30,Root seat and cheeks,Flat root seat,89
+19,20,V30,Root seat and cheeks,Starboard doubler,50
+19,20,V30,Root seat and cheeks,Port doubler,49
+19,20,V30,Root seat and cheeks,Cheek 1,241
+19,20,V30,Root seat and cheeks,Cheek -1,240
+20,21,V09,Starboard wing,Starboard rib 0 section 2,196
+20,21,V09,Starboard wing,Starboard rib 0 section 1,195
+20,21,V09,Starboard wing,Starboard rib 8 section 1,309
+20,21,V09,Starboard wing,Starboard rib 7 section 2,308
+20,21,V09,Starboard wing,Starboard rib 9 section 2,312
+20,21,V09,Starboard wing,Starboard rib 5 section 2,304
+20,21,V09,Starboard wing,Starboard rib 2 section 1,297
+20,21,V09,Starboard wing,Starboard rib 2 section 2,298
+20,21,V09,Starboard wing,Starboard rib 10 section 1,295
+20,21,V09,Starboard wing,Starboard rib 5 section 1,303
+20,21,V09,Starboard wing,Starboard rib 1 section 2,294
+20,21,V09,Starboard wing,Starboard rib 7 section 1,307
+20,21,V09,Starboard wing,Starboard rib 6 section 2,306
+20,21,V09,Starboard wing,Starboard rib 1 section 1,293
+20,21,V09,Starboard wing,Starboard rib 9 section 1,311
+20,21,V09,Starboard wing,Starboard rib 3 section 1,299
+20,21,V09,Starboard wing,Starboard rib 10 section 2,296
+20,21,V09,Starboard wing,Starboard rib 3 section 2,300
+20,21,V09,Starboard wing,Starboard rib 8 section 2,310
+20,21,V09,Starboard wing,Starboard rib 6 section 1,305
+20,21,V09,Starboard wing,Starboard rib 4 section 1,301
+20,21,V09,Starboard wing,Starboard rib 4 section 2,302
+20,21,V09,Starboard wing,Starboard nose,291
+20,21,V09,Starboard wing,Starboard rear,292
+20,21,V09,Starboard wing,Starboard hinge 8,287
+20,21,V09,Starboard wing,Starboard hinge 10,285
+20,21,V09,Starboard wing,Starboard tip edge,315
+20,21,V09,Starboard wing,M4 Starboard hinge 7,250
+20,21,V09,Starboard wing,Starboard fixed edge,284
+20,21,V09,Starboard wing,M4 Starboard hinge 9,251
+20,21,V09,Starboard wing,Starboard hinge 6,286
+20,21,V09,Starboard wing,M4 Starboard hinge 5,249
+20,21,V09,Starboard wing,Starboard servo,313
+20,21,V09,Starboard wing,M4 Aileron 1,222
+21,22,V10,Port wing,Port rib 0 section 2,194
+21,22,V10,Port wing,Port rib 0 section 1,193
+21,22,V10,Port wing,Port rib 6 section 1,273
+21,22,V10,Port wing,Port rib 4 section 1,269
+21,22,V10,Port wing,Port rib 4 section 2,270
+21,22,V10,Port wing,Port rib 8 section 1,277
+21,22,V10,Port wing,Port rib 7 section 2,276
+21,22,V10,Port wing,Port rib 9 section 2,280
+21,22,V10,Port wing,Port rib 5 section 2,272
+21,22,V10,Port wing,Port rib 2 section 1,265
+21,22,V10,Port wing,Port rib 2 section 2,266
+21,22,V10,Port wing,Port rib 10 section 1,263
+21,22,V10,Port wing,Port rib 5 section 1,271
+21,22,V10,Port wing,Port rib 1 section 2,262
+21,22,V10,Port wing,Port rib 7 section 1,275
+21,22,V10,Port wing,Port rib 6 section 2,274
+21,22,V10,Port wing,Port rib 1 section 1,261
+21,22,V10,Port wing,Port rib 3 section 1,267
+21,22,V10,Port wing,Port rib 10 section 2,264
+21,22,V10,Port wing,Port rib 9 section 1,279
+21,22,V10,Port wing,Port rib 3 section 2,268
+21,22,V10,Port wing,Port rib 8 section 2,278
+21,22,V10,Port wing,Port nose,259
+21,22,V10,Port wing,Port rear,260
+21,22,V10,Port wing,Port hinge 6,254
+21,22,V10,Port wing,M4 Port hinge 7,246
+21,22,V10,Port wing,M4 Port hinge 9,247
+21,22,V10,Port wing,Port hinge 8,255
+21,22,V10,Port wing,Port hinge 10,253
+21,22,V10,Port wing,Port tip edge,283
+21,22,V10,Port wing,M4 Port hinge 5,245
+21,22,V10,Port wing,Port fixed edge,252
+21,22,V10,Port wing,Port servo,281
+21,22,V10,Port wing,M4 Aileron -1,221
+22,23,V24,Folded aileron hinge,M4 Starboard hinge 5,249
+22,23,V24,Folded aileron hinge,R pivot 280,32
+23,24,V19,Starboard aileron,Starboard servo,313
+23,24,V19,Starboard aileron,R bridge,27
+23,24,V19,Starboard aileron,R shaft,37
+23,24,V19,Starboard aileron,R arm,26
+23,24,V19,Starboard aileron,R rod,36
+23,24,V19,Starboard aileron,R pad,31
+23,24,V19,Starboard aileron,R horn,30
+23,24,V19,Starboard aileron,M4 Starboard hinge 5,249
+23,24,V19,Starboard aileron,M4 Aileron 1,222
+23,24,V19,Starboard aileron,R pivot 395,33
+23,24,V19,Starboard aileron,R pivot 530,34
+23,24,V19,Starboard aileron,R pivot 280,32
+24,25,V28,Port aileron,Port servo,281
+24,25,V28,Port aileron,L bridge,13
+24,25,V28,Port aileron,L shaft,23
+24,25,V28,Port aileron,L arm,12
+24,25,V28,Port aileron,L rod,22
+24,25,V28,Port aileron,L horn,16
+24,25,V28,Port aileron,L pad,17
+24,25,V28,Port aileron,M4 Port hinge 5,245
+24,25,V28,Port aileron,M4 Aileron -1,221
+24,25,V28,Port aileron,L pivot 395,19
+24,25,V28,Port aileron,L pivot 530,20
+24,25,V28,Port aileron,L pivot 280,18
+25,26,V26,Harness routing,ESC board,68
+25,26,V26,Harness routing,R4 Receiver,148
+25,26,V26,Harness routing,R4 Port tail servo,147
+25,26,V26,Harness routing,M4 R4 Battery 3S,115
+25,26,V26,Harness routing,ESC wrap,69
+25,26,V26,Harness routing,R4 Starboard tail servo,149
+25,26,V26,Harness routing,Starboard servo,313
+25,26,V26,Harness routing,Port servo,281
+25,26,V26,Harness routing,BEC6,56
+25,26,V26,Harness routing,Pack-1_6,126
+25,26,V26,Harness routing,Phase2_9,137
+25,26,V26,Harness routing,Phase0_9,131
+25,26,V26,Harness routing,Phase2_3,135
+25,26,V26,Harness routing,Phase0_3,129
+25,26,V26,Harness routing,Phase1_6,133
+25,26,V26,Harness routing,Radio feed 3,152
+25,26,V26,Harness routing,Pack1_3,127
+25,26,V26,Harness routing,Pack-1_3,125
+25,26,V26,Harness routing,Phase2_6,136
+25,26,V26,Harness routing,Phase1_9,134
+25,26,V26,Harness routing,BEC3,55
+25,26,V26,Harness routing,Pack1_6,128
+25,26,V26,Harness routing,Phase1_3,132
+25,26,V26,Harness routing,Phase0_6,130
+25,26,V26,Harness routing,Wing feed -1 3,188
+25,26,V26,Harness routing,Wing feed 1 3,189
+25,26,V26,Harness routing,R4 TailLead-1_3,150
+25,26,V26,Harness routing,R4 TailLead1_3,151
+25,26,V26,Harness routing,Port lead 6,257
+25,26,V26,Harness routing,Starboard lead 9,290
+25,26,V26,Harness routing,Starboard lead 3,288
+25,26,V26,Harness routing,Port lead 9,258
+25,26,V26,Harness routing,Port lead 3,256
+25,26,V26,Harness routing,Starboard lead 6,289
+26,27,V11,Main gear stack,R2 tapered spring,145
+26,27,V11,Main gear stack,Main mount drilled,120
+26,27,V11,Main gear stack,Saddle keeper,156
+26,27,V11,Main gear stack,Axle -1,51
+26,27,V11,Main gear stack,Axle seat 1,54
+26,27,V11,Main gear stack,Axle 1,52
+26,27,V11,Main gear stack,Axle seat -1,53
+26,27,V11,Main gear stack,Main wheel 1,122
+26,27,V11,Main gear stack,Main wheel -1,121
+27,28,V29,Main wheels,Main wheel -1,121
+27,28,V29,Main wheels,Main wheel 1,122
+27,28,V29,Main wheels,Axle -1,51
+27,28,V29,Main wheels,Axle seat 1,54
+27,28,V29,Main wheels,Axle 1,52
+27,28,V29,Main wheels,Axle seat -1,53
+27,28,V29,Main wheels,Hubcap 1,95
+27,28,V29,Main wheels,Hubcap -1,94
+27,28,V29,Main wheels,R2 tapered spring,145
+28,29,V12,Tail wheel,Tail mount,184
+28,29,V12,Tail wheel,C Tail fork 5,61
+28,29,V12,Tail wheel,C Tail fork -7,60
+28,29,V12,Tail wheel,Tail wheel,187
+28,29,V12,Tail wheel,C Tail pin,62
+28,29,V12,Tail wheel,L push retainer,21
+28,29,V12,Tail wheel,R push retainer,35
+29,30,V27,Covering and closure,Film 1 6,220
+29,30,V27,Covering and closure,Film 1 0.94,219
+29,30,V27,Covering and closure,Film -1 6,218
+29,30,V27,Covering and closure,Film -1 0.94,217
+29,30,V27,Covering and closure,Port tip,282
+29,30,V27,Covering and closure,M4 Port cover,244
+29,30,V27,Covering and closure,Starboard tip,314
+29,30,V27,Covering and closure,M4 Starboard cover,248
+29,30,V27,Covering and closure,M4 Roof,117
+29,30,V27,Covering and closure,Sill lap -1,160
+29,30,V27,Covering and closure,Film 1,73
+29,30,V27,Covering and closure,Film -1,72
+29,30,V27,Covering and closure,Sill lap 1,161
+29,30,V27,Covering and closure,Elevator film -1,70
+29,30,V27,Covering and closure,Tail mount,184
+29,30,V27,Covering and closure,Tail tip -1,185
+29,30,V27,Covering and closure,Fin film -1,75
+29,30,V27,Covering and closure,Fin film 1,76
+29,30,V27,Covering and closure,Tail lap -1 patch 1,181
+29,30,V27,Covering and closure,Fin crown,74
+29,30,V27,Covering and closure,Tail film -1,178
+29,30,V27,Covering and closure,Rudder film 1,155
+29,30,V27,Covering and closure,Fin nose,80
+29,30,V27,Covering and closure,Tail wheel,187
+29,30,V27,Covering and closure,Tail lap 1 patch 1,183
+29,30,V27,Covering and closure,Tail lap -1,180
+29,30,V27,Covering and closure,Elevator film 1,71
+29,30,V27,Covering and closure,Rudder film -1,154
+29,30,V27,Covering and closure,Tail tip 1,186
+29,30,V27,Covering and closure,Tail lap 1,182
+29,30,V27,Covering and closure,Tail film 1,179
+29,30,V27,Covering and closure,Tail bridge,48
+29,30,V27,Covering and closure,Comet 1,67
+29,30,V27,Covering and closure,Comet -1,66
+29,30,V27,Covering and closure,Pinstripe 1,139
+29,30,V27,Covering and closure,Canopy accent 1,64
+29,30,V27,Covering and closure,Pinstripe -1,138
+29,30,V27,Covering and closure,Canopy accent -1,63
+30,31,V14,Complete dry assembly,M4 Roof,117
+30,31,V14,Complete dry assembly,C Floor relieved,59
+30,31,V14,Complete dry assembly,Stabilizer saddle,175
+30,31,V14,Complete dry assembly,Starboard side,176
+30,31,V14,Complete dry assembly,Port side,144
+30,31,V14,Complete dry assembly,C Boom floor,58
+30,31,V14,Complete dry assembly,Wing seat,190
+30,31,V14,Complete dry assembly,Firewall,86
+30,31,V14,Complete dry assembly,C Web W16,238
+30,31,V14,Complete dry assembly,C Web W14,236
+30,31,V14,Complete dry assembly,C Web W12,234
+30,31,V14,Complete dry assembly,C Web W10,232
+30,31,V14,Complete dry assembly,C Web W08,230
+30,31,V14,Complete dry assembly,C Web W06,228
+30,31,V14,Complete dry assembly,C Web W04,226
+30,31,V14,Complete dry assembly,C Web W02,224
+30,31,V14,Complete dry assembly,Upper continuous,243
+30,31,V14,Complete dry assembly,C Web W15,237
+30,31,V14,Complete dry assembly,C Web W13,235
+30,31,V14,Complete dry assembly,C Web W11,233
+30,31,V14,Complete dry assembly,C Web W09,231
+30,31,V14,Complete dry assembly,C Web W07,229
+30,31,V14,Complete dry assembly,C Web W05,227
+30,31,V14,Complete dry assembly,C Web W03,225
+30,31,V14,Complete dry assembly,C Web W01,223
+30,31,V14,Complete dry assembly,Lower continuous,242
+30,31,V14,Complete dry assembly,C Web W17,239
+30,31,V14,Complete dry assembly,M4 Aileron 1,222
+30,31,V14,Complete dry assembly,M4 Aileron -1,221
+30,31,V14,Complete dry assembly,Port rib 0 section 2,194
+30,31,V14,Complete dry assembly,Starboard rib 0 section 2,196
+30,31,V14,Complete dry assembly,Port rib 0 section 1,193
+30,31,V14,Complete dry assembly,Starboard rib 0 section 1,195
+30,31,V14,Complete dry assembly,Stab nose,163
+30,31,V14,Complete dry assembly,Fin nose,80
+30,31,V14,Complete dry assembly,Starboard rib 8 section 1,309
+30,31,V14,Complete dry assembly,Starboard rib 7 section 2,308
+30,31,V14,Complete dry assembly,Starboard rib 9 section 2,312
+30,31,V14,Complete dry assembly,Starboard rib 5 section 2,304
+30,31,V14,Complete dry assembly,Port rear,260
+30,31,V14,Complete dry assembly,Starboard nose,291
+30,31,V14,Complete dry assembly,Port rib 6 section 1,273
+30,31,V14,Complete dry assembly,Starboard rib 2 section 1,297
+30,31,V14,Complete dry assembly,Port rib 4 section 1,269
+30,31,V14,Complete dry assembly,Starboard rib 2 section 2,298
+30,31,V14,Complete dry assembly,Starboard rib 10 section 1,295
+30,31,V14,Complete dry assembly,Starboard rib 5 section 1,303
+30,31,V14,Complete dry assembly,Port rib 4 section 2,270
+30,31,V14,Complete dry assembly,Starboard rib 1 section 2,294
+30,31,V14,Complete dry assembly,Port rib 8 section 1,277
+30,31,V14,Complete dry assembly,Port rib 7 section 2,276
+30,31,V14,Complete dry assembly,Starboard rib 7 section 1,307
+30,31,V14,Complete dry assembly,Starboard rib 6 section 2,306
+30,31,V14,Complete dry assembly,Starboard rib 1 section 1,293
+30,31,V14,Complete dry assembly,Port rib 9 section 2,280
+30,31,V14,Complete dry assembly,Port rib 5 section 2,272
+30,31,V14,Complete dry assembly,Starboard rib 9 section 1,311
+30,31,V14,Complete dry assembly,Starboard rib 3 section 1,299
+30,31,V14,Complete dry assembly,Starboard rib 10 section 2,296
+30,31,V14,Complete dry assembly,Starboard rib 3 section 2,300
+30,31,V14,Complete dry assembly,Starboard rib 8 section 2,310
+30,31,V14,Complete dry assembly,Port nose,259
+30,31,V14,Complete dry assembly,Port rib 2 section 1,265
+30,31,V14,Complete dry assembly,Port rib 2 section 2,266
+30,31,V14,Complete dry assembly,Port rib 10 section 1,263
+30,31,V14,Complete dry assembly,Port rib 5 section 1,271
+30,31,V14,Complete dry assembly,Port rib 1 section 2,262
+30,31,V14,Complete dry assembly,Starboard rear,292
+30,31,V14,Complete dry assembly,Port rib 7 section 1,275
+30,31,V14,Complete dry assembly,Port rib 6 section 2,274
+30,31,V14,Complete dry assembly,Starboard rib 6 section 1,305
+30,31,V14,Complete dry assembly,Port rib 1 section 1,261
+30,31,V14,Complete dry assembly,Port rib 3 section 1,267
+30,31,V14,Complete dry assembly,Port rib 10 section 2,264
+30,31,V14,Complete dry assembly,Port rib 9 section 1,279
+30,31,V14,Complete dry assembly,Starboard rib 4 section 1,301
+30,31,V14,Complete dry assembly,Port rib 3 section 2,268
+30,31,V14,Complete dry assembly,Port rib 8 section 2,278
+30,31,V14,Complete dry assembly,Starboard rib 4 section 2,302
+30,31,V14,Complete dry assembly,Stab rib 3,168
+30,31,V14,Complete dry assembly,Stab rib 7,172
+30,31,V14,Complete dry assembly,Stab rib 1,164
+30,31,V14,Complete dry assembly,Stab rib 6,171
+30,31,V14,Complete dry assembly,Stab leading rail,162
+30,31,V14,Complete dry assembly,Stab rib 2,167
+30,31,V14,Complete dry assembly,Stab rib 5,170
+30,31,V14,Complete dry assembly,Stab rib 9,174
+30,31,V14,Complete dry assembly,Stab rib 11,166
+30,31,V14,Complete dry assembly,Stab rib 4,169
+30,31,V14,Complete dry assembly,Stab rib 8,173
+30,31,V14,Complete dry assembly,M4 Stab hinge rail,119
+30,31,V14,Complete dry assembly,M4 Elevator,113
+30,31,V14,Complete dry assembly,Stab rib 10,165
+30,31,V14,Complete dry assembly,Fin rib 1,82
+30,31,V14,Complete dry assembly,Fin rib 4,85
+30,31,V14,Complete dry assembly,M4 Fin hinge rail,114
+30,31,V14,Complete dry assembly,Fin rib 0,81
+30,31,V14,Complete dry assembly,M4 Rudder,118
+30,31,V14,Complete dry assembly,Fin rib 3,84
+30,31,V14,Complete dry assembly,Fin rib 2,83
+30,31,V14,Complete dry assembly,Fin leading rail,79
+30,31,V14,Complete dry assembly,C Tail pin,62
+30,31,V14,Complete dry assembly,Main wheel -1,121
+30,31,V14,Complete dry assembly,R2 tapered spring,145
+30,31,V14,Complete dry assembly,C Tail fork 5,61
+30,31,V14,Complete dry assembly,Tail wheel,187
+30,31,V14,Complete dry assembly,C Tail fork -7,60
+30,31,V14,Complete dry assembly,Main wheel 1,122
+30,31,V14,Complete dry assembly,L push retainer,21
+30,31,V14,Complete dry assembly,R push retainer,35

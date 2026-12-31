@@ -1,0 +1,177 @@
+﻿Code,M4 body,Whole PDF,Page,Stock,Blank L,Blank W,M4 projected L,M4 projected W,Page and placement error mm,Master vs whole contour mm,Direct profile deviation mm,Holes,Master vs whole hole error mm,M4 hole error mm,Operation,Result
+FSP,Port side,02_Whole_A1.pdf,1,1,776.0,70.0,776.0,70.0,9e-05,0.0,9e-05,10,0.0,0.0001,Profile,CHECKED
+S4A,Starboard rib 4 section 1,02_Whole_A4.pdf,3,1,160.5551,28.8423,160.5551,28.8423,9e-05,5e-05,6e-05,4,0.0,0.0,Profile,CHECKED
+X734a,Saddle link 734,02_Whole_A4.pdf,2,1,50.0,4.0,50.0,4.0,0.00011,2e-05,,0,0,0,Shape after bonding,CHECKED
+X734b,Saddle link 734,02_Whole_A4.pdf,2,1,50.0,4.0,50.0,4.0,0.00011,0.0,,0,0,0,Shape after bonding,CHECKED
+X798a,Saddle link 798,02_Whole_A4.pdf,2,1,50.0,4.0,50.0,4.0,0.00011,0.0,,0,0,0,Shape after bonding,CHECKED
+X798b,Saddle link 798,02_Whole_A4.pdf,2,1,50.0,4.0,50.0,4.0,0.00011,0.0,,0,0,0,Shape after bonding,CHECKED
+P3A,Port rib 3 section 1,02_Whole_A4.pdf,3,1,159.9591,28.8131,159.9591,28.8131,9e-05,5e-05,6e-05,4,0.0,0.0,Profile,CHECKED
+S3A,Starboard rib 3 section 1,02_Whole_A4.pdf,4,1,159.9591,28.8131,159.9591,28.8131,9e-05,0.0,6e-05,4,0.0,0.0,Profile,CHECKED
+HP10,Port hinge 10,02_Whole_A4.pdf,7,1,20.6,9.0,20.6,9.0,1e-05,0.0,,0,0,0,Check M4 fit detail,CHECKED
+HS10,Starboard hinge 10,02_Whole_A4.pdf,7,1,20.6,9.0,20.6,9.0,1e-05,0.0,,0,0,0,Check M4 fit detail,CHECKED
+FSS,Starboard side,02_Whole_A1.pdf,1,2,776.0,70.0,776.0,70.0,9e-05,0.0,9e-05,10,0.0,0.0001,Profile,CHECKED
+S2A,Starboard rib 2 section 1,02_Whole_A4.pdf,4,2,159.3631,28.7839,159.3631,28.7839,9e-05,0.0,6e-05,4,0.0,0.0,Profile,CHECKED
+P2A,Port rib 2 section 1,02_Whole_A4.pdf,4,2,159.3631,28.7839,159.3631,28.7839,9e-05,5e-05,6e-05,4,0.0,0.0,Profile,CHECKED
+S1A,Starboard rib 1 section 1,02_Whole_A4.pdf,3,2,157.1411,28.6761,157.1411,28.6761,9e-05,0.0,6e-05,1,0.0,0.0,Profile,CHECKED
+BT,C Boom floor,02_Whole_A2.pdf,1,3,393.0818,54.0,392.8218,54.0,5e-05,0.0,,0,0,0,Bevel ends,CHECKED
+P4A,Port rib 4 section 1,02_Whole_A4.pdf,3,3,160.5551,28.8423,160.5551,28.8423,5e-05,5e-05,6e-05,4,0.0,0.0,Profile,CHECKED
+HP6,Port hinge 6,02_Whole_A4.pdf,3,3,57.6,9.0,57.6,9.0,6e-05,0.0,,0,0,0,Check M4 fit detail,CHECKED
+HP7,M4 Port hinge 7,02_Whole_A4.pdf,9,3,57.6,9.0,57.6,9.0,6e-05,2e-05,,0,0,0,Check M4 fit detail,CHECKED
+HP8,Port hinge 8,02_Whole_A4.pdf,9,3,57.6,9.0,57.6,9.0,6e-05,0.0,,0,0,0,Check M4 fit detail,CHECKED
+FL,C Floor relieved,02_Whole_A3.pdf,1,3,386.0,54.0,386.0,54.0,5e-05,0.0,5e-05,4,0.0,0.0,Profile,CHECKED
+HA,Hatch,02_Whole_A4.pdf,2,3,143.0,50.0,143.0,50.0,5e-05,0.0,,0,0,0,Check M4 fit detail,CHECKED
+HP9,M4 Port hinge 9,02_Whole_A4.pdf,7,3,57.6,9.0,57.6,9.0,6e-05,0.0,,0,0,0,Check M4 fit detail,CHECKED
+HS6,Starboard hinge 6,02_Whole_A4.pdf,7,3,57.6,9.0,57.6,9.0,6e-05,0.0,,0,0,0,Check M4 fit detail,CHECKED
+HS7,M4 Starboard hinge 7,02_Whole_A4.pdf,8,3,57.6,9.0,57.6,9.0,6e-05,0.0,,0,0,0,Check M4 fit detail,CHECKED
+HS8,Starboard hinge 8,02_Whole_A4.pdf,8,3,57.6,9.0,57.6,9.0,6e-05,0.0,,0,0,0,Check M4 fit detail,CHECKED
+ALPa,M4 Aileron -1,02_Whole_A3.pdf,1,3,296.0,54.0,296.0,54.0,3e-05,0.0,,5,0.0,0.0,Check M4 fit detail,CHECKED
+WS,Wing seat,02_Whole_A4.pdf,1,3,240.0,50.0,240.0,50.0,4e-05,0.0,3e-05,6,0.0,0.0,Profile,CHECKED
+S9A,Starboard rib 9 section 1,02_Whole_A4.pdf,4,3,102.0,28.8475,102.0,28.8474,0.0001,0.0001,6e-05,4,0.0,0.0,Profile,CHECKED
+TESa,Starboard tip edge,02_Whole_A4.pdf,5,3,39.92,51.507,39.92,51.5069,5e-05,0.0,,0,0,0,Shape after bonding,CHECKED
+TESc,Starboard tip edge,02_Whole_A4.pdf,6,3,39.92,51.507,39.92,51.5069,5e-05,2e-05,,0,0,0,Shape after bonding,CHECKED
+P5F,Port rib 5 section 2,02_Whole_A4.pdf,4,3,67.6075,30.0353,67.6075,30.0353,6e-05,0.0001,6e-05,0,0,0,Profile,CHECKED
+ALPb,M4 Aileron -1,02_Whole_A3.pdf,1,3,296.0,54.0,296.0,54.0,3e-05,0.0,,5,0.0,0.0,Check M4 fit detail,CHECKED
+S10A,Starboard rib 10 section 1,02_Whole_A4.pdf,4,3,102.0,28.8475,102.0,28.8474,0.0001,0.0001,6e-05,0,0,0,Profile,CHECKED
+P6F,Port rib 6 section 2,02_Whole_A4.pdf,6,3,67.6075,30.0353,67.6075,30.0353,6e-05,6e-05,5e-05,2,0.0,0.0,Profile,CHECKED
+TESb,Starboard tip edge,02_Whole_A4.pdf,2,3,39.92,51.507,39.92,51.5069,5e-05,0.0,,0,0,0,Shape after bonding,CHECKED
+ALPc,M4 Aileron -1,02_Whole_A3.pdf,1,3,296.0,54.0,296.0,54.0,3e-05,0.0,,5,0.0,0.0,Check M4 fit detail,CHECKED
+TEPa,Port tip edge,02_Whole_A4.pdf,5,3,39.92,51.507,39.92,51.5069,4e-05,0.0,,0,0,0,Shape after bonding,CHECKED
+TEPb,Port tip edge,02_Whole_A4.pdf,5,3,39.92,51.507,39.92,51.5069,4e-05,0.0,,0,0,0,Shape after bonding,CHECKED
+TEPc,Port tip edge,02_Whole_A4.pdf,5,3,39.92,51.507,39.92,51.5069,5e-05,0.0,,0,0,0,Shape after bonding,CHECKED
+P7F,Port rib 7 section 2,02_Whole_A4.pdf,6,3,67.6075,30.0353,67.6075,30.0353,6e-05,5e-05,1e-05,2,0.0,0.0,Profile,CHECKED
+P8F,Port rib 8 section 2,02_Whole_A4.pdf,6,3,67.6075,30.0353,67.6075,30.0353,6e-05,0.00011,5e-05,2,0.0,0.0,Profile,CHECKED
+FXP,Port fixed edge,02_Whole_A4.pdf,1,3,260.0,8.0,260.0,7.9199,3e-05,0.0,,0,0,0,Shape after bonding,CHECKED
+FXS,Starboard fixed edge,02_Whole_A4.pdf,5,3,260.0,8.0,260.0,7.9199,3e-05,0.0,,0,0,0,Shape after bonding,CHECKED
+ALSa,M4 Aileron 1,02_Whole_A3.pdf,2,4,296.0,54.0,296.0,54.0,3e-05,0.0,,5,0.0,0.0,Check M4 fit detail,CHECKED
+P9F,Port rib 9 section 2,02_Whole_A4.pdf,6,4,67.6075,30.0353,67.6075,30.0353,4e-05,5e-05,5e-05,2,0.0,0.0,Profile,CHECKED
+S3F,Starboard rib 3 section 2,02_Whole_A4.pdf,7,4,66.9255,30.006,66.9255,30.006,4e-05,6e-05,5e-05,2,0.0,0.0,Profile,CHECKED
+P3F,Port rib 3 section 2,02_Whole_A4.pdf,7,4,66.9255,30.006,66.9255,30.006,5e-05,3e-05,1e-05,2,0.0,0.0,Profile,CHECKED
+P2F,Port rib 2 section 2,02_Whole_A4.pdf,7,4,66.3295,29.981,66.3295,29.981,6e-05,5e-05,5e-05,2,0.0,0.0,Profile,CHECKED
+S2F,Starboard rib 2 section 2,02_Whole_A4.pdf,7,4,66.3295,29.981,66.3295,29.981,6e-05,5e-05,5e-05,2,0.0,0.0,Profile,CHECKED
+HS9,M4 Starboard hinge 9,02_Whole_A4.pdf,8,4,57.6,9.0,57.6,9.0,4e-05,0.0,,0,0,0,Check M4 fit detail,CHECKED
+P1F,Port rib 1 section 2,02_Whole_A4.pdf,7,4,64.1075,29.8333,64.1075,29.8333,5e-05,3e-05,1e-05,0,0,0,Profile,CHECKED
+P10F,Port rib 10 section 2,02_Whole_A4.pdf,6,4,67.6075,30.0353,67.6075,30.0353,4e-05,4e-05,3e-05,0,0,0,Profile,CHECKED
+ALSb,M4 Aileron 1,02_Whole_A3.pdf,2,4,296.0,54.0,296.0,54.0,3e-05,0.0,,5,0.0,0.0,Check M4 fit detail,CHECKED
+S1F,Starboard rib 1 section 2,02_Whole_A4.pdf,7,4,64.1075,29.8333,64.1075,29.8333,5e-05,3e-05,1e-05,0,0,0,Profile,CHECKED
+S5F,Starboard rib 5 section 2,02_Whole_A4.pdf,6,4,67.6075,30.0353,67.6075,30.0353,4e-05,4e-05,3e-05,0,0,0,Profile,CHECKED
+S6F,Starboard rib 6 section 2,02_Whole_A4.pdf,6,4,67.6075,30.0353,67.6075,30.0353,4e-05,5e-05,1e-05,2,0.0,0.0,Profile,CHECKED
+ALSc,M4 Aileron 1,02_Whole_A3.pdf,2,4,296.0,54.0,296.0,54.0,3e-05,0.0,,5,0.0,0.0,Check M4 fit detail,CHECKED
+S7F,Starboard rib 7 section 2,02_Whole_A4.pdf,6,4,67.6075,30.0353,67.6075,30.0353,4e-05,5e-05,3e-05,2,0.0,0.0,Profile,CHECKED
+S8F,Starboard rib 8 section 2,02_Whole_A4.pdf,6,4,67.6075,30.0353,67.6075,30.0353,4e-05,0.00011,5e-05,2,0.0,0.0,Profile,CHECKED
+P1A,Port rib 1 section 1,02_Whole_A4.pdf,4,4,157.1411,28.6761,157.1411,28.6761,2e-05,0.0001,7e-05,1,0.0,0.0,Profile,CHECKED
+HP5,M4 Port hinge 5,02_Whole_A4.pdf,5,4,39.0,9.0,39.0,9.0,2e-05,0.0,,0,0,0,Check M4 fit detail,CHECKED
+S5A,Starboard rib 5 section 1,02_Whole_A4.pdf,2,4,102.0,28.8475,102.0,28.8474,5e-05,5e-05,6e-05,1,0.0,0.0,Profile,CHECKED
+HS5,M4 Starboard hinge 5,02_Whole_A4.pdf,7,4,39.0,9.0,39.0,9.0,2e-05,0.0,,0,0,0,Check M4 fit detail,CHECKED
+S9F,Starboard rib 9 section 2,02_Whole_A4.pdf,6,4,67.6075,30.0353,67.6075,30.0353,4e-05,0.0001,5e-05,2,0.0,0.0,Profile,CHECKED
+P5A,Port rib 5 section 1,02_Whole_A4.pdf,3,4,102.0,28.8475,102.0,28.8474,5e-05,5e-05,6e-05,1,0.0,0.0,Profile,CHECKED
+P8A,Port rib 8 section 1,02_Whole_A4.pdf,1,4,102.0,28.8475,102.0,28.8474,2e-05,5e-05,6e-05,4,0.0,0.0,Profile,CHECKED
+S6A,Starboard rib 6 section 1,02_Whole_A4.pdf,3,4,102.0,28.8475,102.0,28.8474,2e-05,0.0001,6e-05,4,0.0,0.0,Profile,CHECKED
+S10F,Starboard rib 10 section 2,02_Whole_A4.pdf,6,4,67.6075,30.0353,67.6075,30.0353,4e-05,0.0001,5e-05,0,0,0,Profile,CHECKED
+P6A,Port rib 6 section 1,02_Whole_A4.pdf,3,4,102.0,28.8475,102.0,28.8474,3e-05,0.0001,6e-05,4,0.0,0.0,Profile,CHECKED
+P9A,Port rib 9 section 1,02_Whole_A4.pdf,1,4,102.0,28.8475,102.0,28.8474,3e-05,0.0001,6e-05,4,0.0,0.0,Profile,CHECKED
+S7A,Starboard rib 7 section 1,02_Whole_A4.pdf,4,4,102.0,28.8475,102.0,28.8474,0.0001,5e-05,6e-05,4,0.0,0.0,Profile,CHECKED
+P4F,Port rib 4 section 2,02_Whole_A4.pdf,6,4,67.5215,30.0309,67.5215,30.0309,4e-05,0.0001,6e-05,2,0.0,0.0,Profile,CHECKED
+S4F,Starboard rib 4 section 2,02_Whole_A4.pdf,7,4,67.5215,30.0309,67.5215,30.0309,4e-05,6e-05,1e-05,2,0.0,0.0,Profile,CHECKED
+P7A,Port rib 7 section 1,02_Whole_A4.pdf,3,4,102.0,28.8475,102.0,28.8474,0.0001,0.0001,6e-05,4,0.0,0.0,Profile,CHECKED
+P10A,Port rib 10 section 1,02_Whole_A4.pdf,1,4,102.0,28.8475,102.0,28.8474,0.0001,0.0001,6e-05,0,0,0,Profile,CHECKED
+S8A,Starboard rib 8 section 1,02_Whole_A4.pdf,4,4,102.0,28.8475,102.0,28.8474,0.0001,5e-05,6e-05,4,0.0,0.0,Profile,CHECKED
+ELa,M4 Elevator,02_Whole_A2.pdf,1,5,460.0002,34.5,460.0,34.5,5e-05,0.0,,10,0.0,0.0,Shape after bonding,CHECKED
+ELc,M4 Elevator,02_Whole_A2.pdf,1,5,460.0002,34.5,460.0,34.5,5e-05,0.0,,10,0.0,0.0,Shape after bonding,CHECKED
+ELb,M4 Elevator,02_Whole_A2.pdf,1,5,460.0002,34.5,460.0,34.5,5e-05,0.0,,10,0.0,0.0,Shape after bonding,CHECKED
+RUa,M4 Rudder,02_Whole_A4.pdf,1,5,160.0,45.5,160.0,45.5,5e-05,1e-05,,4,0.0,0.0,Check M4 fit detail,CHECKED
+RUb,M4 Rudder,02_Whole_A4.pdf,1,5,160.0,45.5,160.0,45.5,7e-05,1e-05,,4,0.0,0.0,Check M4 fit detail,CHECKED
+RUc,M4 Rudder,02_Whole_A4.pdf,2,5,160.0,45.5,160.0,45.5,9e-05,0.0,,4,0.0,0.0,Check M4 fit detail,CHECKED
+V1c,Fin rib 1,02_Whole_A4.pdf,6,5,88.0,8.0,88.0,8.0,1e-05,0.0,1e-05,0,0,0,Profile,CHECKED
+V2a,Fin rib 2,02_Whole_A4.pdf,7,5,88.0,8.0,88.0,8.0,1e-05,0.0,1e-05,0,0,0,Profile,CHECKED
+V2b,Fin rib 2,02_Whole_A4.pdf,7,5,88.0,8.0,88.0,8.0,2e-05,0.0,1e-05,0,0,0,Profile,CHECKED
+V2c,Fin rib 2,02_Whole_A4.pdf,8,5,88.0,8.0,88.0,8.0,3e-05,0.0,1e-05,0,0,0,Profile,CHECKED
+V3a,Fin rib 3,02_Whole_A4.pdf,8,5,88.0,8.0,88.0,8.0,4e-05,0.0,1e-05,0,0,0,Profile,CHECKED
+TLa,Stab leading rail,02_Whole_A2.pdf,1,5,500.0002,10.5,500.0,10.0,6e-05,0.0,,0,0,0,Shape after bonding,CHECKED
+V3b,Fin rib 3,02_Whole_A4.pdf,8,5,88.0,8.0,88.0,8.0,6e-05,0.0,1e-05,0,0,0,Profile,CHECKED
+V3c,Fin rib 3,02_Whole_A4.pdf,8,5,88.0,8.0,88.0,8.0,7e-05,0.0,1e-05,0,0,0,Profile,CHECKED
+V4a,Fin rib 4,02_Whole_A4.pdf,8,5,88.0,8.0,88.0,8.0,8e-05,0.0,1e-05,0,0,0,Profile,CHECKED
+V4b,Fin rib 4,02_Whole_A4.pdf,8,5,88.0,8.0,88.0,8.0,9e-05,0.0,1e-05,0,0,0,Profile,CHECKED
+V4c,Fin rib 4,02_Whole_A4.pdf,8,5,88.0,8.0,88.0,8.0,0.0001,0.0,1e-05,0,0,0,Profile,CHECKED
+TLb,Stab leading rail,02_Whole_A2.pdf,1,6,500.0002,10.5,500.0,10.0,6e-05,0.0,,0,0,0,Shape after bonding,CHECKED
+VLa,Fin leading rail,02_Whole_A4.pdf,5,6,181.0,12.0,181.0,12.0,6e-05,0.0,2e-05,0,0,0,Profile,CHECKED
+T3a,Stab rib 3,02_Whole_A4.pdf,9,6,87.4941,7.9905,87.4941,7.9905,8e-05,0.0001,4e-05,0,0,0,Profile,CHECKED
+T5b,Stab rib 5,02_Whole_A4.pdf,9,6,87.4941,7.9905,87.4941,7.9905,9e-05,0.0,4e-05,0,0,0,Profile,CHECKED
+T10a,Stab rib 10,02_Whole_A4.pdf,9,6,87.4941,7.9905,87.4941,7.9905,0.0001,4e-05,4e-05,0,0,0,Profile,CHECKED
+T3b,Stab rib 3,02_Whole_A4.pdf,9,6,87.4941,7.9905,87.4941,7.9905,8e-05,0.0001,4e-05,0,0,0,Profile,CHECKED
+T6a,Stab rib 6,02_Whole_A4.pdf,9,6,87.4941,7.9905,87.4941,7.9905,9e-05,4e-05,5e-05,0,0,0,Profile,CHECKED
+T10b,Stab rib 10,02_Whole_A4.pdf,9,6,87.4941,7.9905,87.4941,7.9905,0.0001,4e-05,4e-05,0,0,0,Profile,CHECKED
+TLc,Stab leading rail,02_Whole_A2.pdf,1,6,500.0002,10.5,500.0,10.0,6e-05,0.0,,0,0,0,Shape after bonding,CHECKED
+VLb,Fin leading rail,02_Whole_A4.pdf,5,6,181.0,12.0,181.0,12.0,6e-05,0.0,2e-05,0,0,0,Profile,CHECKED
+T4a,Stab rib 4,02_Whole_A4.pdf,9,6,87.4941,7.9905,87.4941,7.9905,8e-05,0.0001,4e-05,0,0,0,Profile,CHECKED
+T6b,Stab rib 6,02_Whole_A4.pdf,9,6,87.4941,7.9905,87.4941,7.9905,9e-05,0.0,5e-05,0,0,0,Profile,CHECKED
+T11a,Stab rib 11,02_Whole_A4.pdf,9,6,87.4941,7.9905,87.4941,7.9905,0.0001,4e-05,4e-05,0,0,0,Profile,CHECKED
+TLd,Stab leading rail,02_Whole_A2.pdf,1,6,500.0002,10.5,500.0,10.0,6e-05,0.0,,0,0,0,Shape after bonding,CHECKED
+VLc,Fin leading rail,02_Whole_A4.pdf,5,6,181.0,12.0,181.0,12.0,6e-05,0.0,2e-05,0,0,0,Profile,CHECKED
+T4b,Stab rib 4,02_Whole_A4.pdf,9,6,87.4941,7.9905,87.4941,7.9905,8e-05,0.0001,4e-05,0,0,0,Profile,CHECKED
+T7a,Stab rib 7,02_Whole_A4.pdf,9,6,87.4941,7.9905,87.4941,7.9905,9e-05,4e-05,4e-05,0,0,0,Profile,CHECKED
+T11b,Stab rib 11,02_Whole_A4.pdf,9,6,87.4941,7.9905,87.4941,7.9905,0.0001,4e-05,4e-05,0,0,0,Profile,CHECKED
+THa,M4 Stab hinge rail,02_Whole_A2.pdf,1,6,500.0002,10.5,500.0,10.0,6e-05,0.0,,0,0,0,Shape after bonding,CHECKED
+T5a,Stab rib 5,02_Whole_A4.pdf,9,6,87.4941,7.9905,87.4941,7.9905,8e-05,0.0001,4e-05,0,0,0,Profile,CHECKED
+T7b,Stab rib 7,02_Whole_A4.pdf,9,6,87.4941,7.9905,87.4941,7.9905,9e-05,0.0,4e-05,0,0,0,Profile,CHECKED
+VLd,Fin leading rail,02_Whole_A4.pdf,5,6,181.0,12.0,181.0,12.0,6e-05,0.0,2e-05,0,0,0,Profile,CHECKED
+T8a,Stab rib 8,02_Whole_A4.pdf,9,6,87.4941,7.9905,87.4941,7.9905,0.0001,4e-05,4e-05,0,0,0,Profile,CHECKED
+THb,M4 Stab hinge rail,02_Whole_A2.pdf,1,6,500.0002,10.5,500.0,10.0,6e-05,0.0,,0,0,0,Shape after bonding,CHECKED
+VHa,M4 Fin hinge rail,02_Whole_A4.pdf,5,6,176.0,12.0,176.0,12.0,6e-05,0.0,,0,0,0,Check M4 fit detail,CHECKED
+VHd,M4 Fin hinge rail,02_Whole_A4.pdf,5,6,176.0,12.0,176.0,12.0,8e-05,0.0,,0,0,0,Check M4 fit detail,CHECKED
+T8b,Stab rib 8,02_Whole_A4.pdf,9,6,87.4941,7.9905,87.4941,7.9905,0.0001,4e-05,4e-05,0,0,0,Profile,CHECKED
+THc,M4 Stab hinge rail,02_Whole_A2.pdf,1,6,500.0002,10.5,500.0,10.0,6e-05,0.0,,0,0,0,Shape after bonding,CHECKED
+T9a,Stab rib 9,02_Whole_A4.pdf,9,6,87.4941,7.9905,87.4941,7.9905,0.0001,4e-05,4e-05,0,0,0,Profile,CHECKED
+VHb,M4 Fin hinge rail,02_Whole_A4.pdf,5,6,176.0,12.0,176.0,12.0,6e-05,0.0,,0,0,0,Check M4 fit detail,CHECKED
+T1a,Stab rib 1,02_Whole_A4.pdf,8,6,87.4941,7.9905,87.4941,7.9905,8e-05,0.0001,5e-05,0,0,0,Profile,CHECKED
+T2a,Stab rib 2,02_Whole_A4.pdf,8,6,87.4941,7.9905,87.4941,7.9905,9e-05,3e-05,5e-05,0,0,0,Profile,CHECKED
+THd,M4 Stab hinge rail,02_Whole_A2.pdf,1,6,500.0002,10.5,500.0,10.0,6e-05,0.0,,0,0,0,Shape after bonding,CHECKED
+T9b,Stab rib 9,02_Whole_A4.pdf,9,6,87.4941,7.9905,87.4941,7.9905,0.0001,4e-05,4e-05,0,0,0,Profile,CHECKED
+T1b,Stab rib 1,02_Whole_A4.pdf,8,6,87.4941,7.9905,87.4941,7.9905,8e-05,0.0001,5e-05,0,0,0,Profile,CHECKED
+T2b,Stab rib 2,02_Whole_A4.pdf,8,6,87.4941,7.9905,87.4941,7.9905,9e-05,3e-05,5e-05,0,0,0,Profile,CHECKED
+VHc,M4 Fin hinge rail,02_Whole_A4.pdf,5,6,176.0,12.0,176.0,12.0,6e-05,0.0,,0,0,0,Check M4 fit detail,CHECKED
+V0a,Fin rib 0,02_Whole_A4.pdf,3,6,88.0,8.0,88.0,8.0,1e-05,0.0,1e-05,0,0,0,Profile,CHECKED
+V0b,Fin rib 0,02_Whole_A4.pdf,2,6,88.0,8.0,88.0,8.0,1e-05,0.0,1e-05,0,0,0,Profile,CHECKED
+V0c,Fin rib 0,02_Whole_A4.pdf,6,6,88.0,8.0,88.0,8.0,2e-05,0.0,1e-05,0,0,0,Profile,CHECKED
+V1a,Fin rib 1,02_Whole_A4.pdf,6,6,88.0,8.0,88.0,8.0,3e-05,0.0,1e-05,0,0,0,Profile,CHECKED
+V1b,Fin rib 1,02_Whole_A4.pdf,6,6,88.0,8.0,88.0,8.0,4e-05,0.0,1e-05,0,0,0,Profile,CHECKED
+RSPa,Port rear,02_Whole_A1.pdf,1,7,599.92,9.0,599.92,9.0,7e-05,0.0,7e-05,0,0,0,Profile,CHECKED
+P0F,Port rib 0 section 2,02_Whole_A4.pdf,7,7,64.1075,29.8333,64.1075,29.8333,7e-05,5e-05,5e-05,0,0,0,Profile,CHECKED
+S0F,Starboard rib 0 section 2,02_Whole_A4.pdf,7,7,64.1075,29.8333,64.1075,29.8333,8e-05,0.0,3e-05,0,0,0,Profile,CHECKED
+W02,C Web W02,02_Whole_A4.pdf,7,7,18.0,94.0,18.0,94.0,9e-05,1e-05,,0,0,0,Scarf 24 mm,CHECKED
+W03,C Web W03,02_Whole_A4.pdf,7,7,18.0,94.0,18.0,94.0,9e-05,1e-05,,0,0,0,Scarf 24 mm,CHECKED
+W04,C Web W04,02_Whole_A4.pdf,7,7,18.0,94.0,18.0,94.0,9e-05,1e-05,,0,0,0,Scarf 24 mm,CHECKED
+W05,C Web W05,02_Whole_A4.pdf,7,7,18.0,94.0,18.0,94.0,9e-05,1e-05,,0,0,0,Scarf 24 mm,CHECKED
+W06,C Web W06,02_Whole_A4.pdf,7,7,18.0,94.0,18.0,94.0,0.0001,1e-05,,0,0,0,Scarf 24 mm,CHECKED
+W07,C Web W07,02_Whole_A4.pdf,7,7,18.0,94.0,18.0,94.0,0.0001,1e-05,,0,0,0,Scarf 24 mm,CHECKED
+W08,C Web W08,02_Whole_A4.pdf,6,7,18.0,94.0,18.0,94.0,0.0001,1e-05,,0,0,0,Scarf 24 mm,CHECKED
+W09,C Web W09,02_Whole_A4.pdf,6,7,18.0,94.0,18.0,94.0,0.0001,1e-05,,0,0,0,Scarf 24 mm,CHECKED
+W10,C Web W10,02_Whole_A4.pdf,8,7,18.0,94.0,18.0,94.0,0.00011,1e-05,,0,0,0,Scarf 24 mm,CHECKED
+W11,C Web W11,02_Whole_A4.pdf,8,7,18.0,94.0,18.0,94.0,0.00011,1e-05,,0,0,0,Scarf 24 mm,CHECKED
+W12,C Web W12,02_Whole_A4.pdf,8,7,18.0,94.0,18.0,94.0,0.00011,1e-05,,0,0,0,Scarf 24 mm,CHECKED
+W13,C Web W13,02_Whole_A4.pdf,8,7,18.0,94.0,18.0,94.0,0.00011,1e-05,,0,0,0,Scarf 24 mm,CHECKED
+RSPb,Port rear,02_Whole_A1.pdf,1,7,599.92,9.0,599.92,9.0,7e-05,0.0,7e-05,0,0,0,Profile,CHECKED
+RSSa,Starboard rear,02_Whole_A1.pdf,1,7,599.92,9.0,599.92,9.0,7e-05,0.0,7e-05,0,0,0,Profile,CHECKED
+GPa,Fin gusset -1,02_Whole_A4.pdf,6,7,23.0,9.0,23.0,9.0,7e-05,0.0,0.0,0,0,0,Profile,CHECKED
+GPb,Fin gusset -1,02_Whole_A4.pdf,1,7,23.0,9.0,23.0,9.0,7e-05,0.0,0.0,0,0,0,Profile,CHECKED
+GSa,Fin gusset 1,02_Whole_A4.pdf,1,7,23.0,9.0,23.0,9.0,8e-05,0.0,0.0,0,0,0,Profile,CHECKED
+GSb,Fin gusset 1,02_Whole_A4.pdf,1,7,23.0,9.0,23.0,9.0,8e-05,0.0,0.0,0,0,0,Profile,CHECKED
+RSSb,Starboard rear,02_Whole_A1.pdf,1,7,599.92,9.0,599.92,9.0,7e-05,0.0,7e-05,0,0,0,Profile,CHECKED
+SDd,Stabilizer saddle,02_Whole_A4.pdf,2,7,106.0,50.0,106.0,50.0,2e-05,1e-05,,0,0,0,Shape after bonding,CHECKED
+SDa,Stabilizer saddle,02_Whole_A4.pdf,2,7,106.0,50.0,106.0,50.0,2e-05,1e-05,,0,0,0,Shape after bonding,CHECKED
+SDc,Stabilizer saddle,02_Whole_A4.pdf,2,7,106.0,50.0,106.0,50.0,3e-05,1e-05,,0,0,0,Shape after bonding,CHECKED
+SDb,Stabilizer saddle,02_Whole_A4.pdf,3,7,106.0,50.0,106.0,50.0,4e-05,0.0,,0,0,0,Shape after bonding,CHECKED
+P0A,Port rib 0 section 1,02_Whole_A4.pdf,4,7,157.1411,28.6761,157.1411,28.6761,5e-05,5e-05,7e-05,0,0,0,Profile,CHECKED
+S0A,Starboard rib 0 section 1,02_Whole_A4.pdf,5,7,157.1411,28.6761,157.1411,28.6761,7e-05,2e-05,6e-05,0,0,0,Profile,CHECKED
+NSPa,Port nose,02_Whole_A1.pdf,1,8,599.9202,6.0,599.92,5.9505,7e-05,0.0,,0,0,0,Shape after bonding,CHECKED
+W14,C Web W14,02_Whole_A4.pdf,8,8,18.0,94.0,18.0,94.0,7e-05,1e-05,,0,0,0,Scarf 24 mm,CHECKED
+W15,C Web W15,02_Whole_A4.pdf,8,8,18.0,94.0,18.0,94.0,7e-05,1e-05,,0,0,0,Scarf 24 mm,CHECKED
+W16,C Web W16,02_Whole_A4.pdf,8,8,18.0,94.0,18.0,94.0,8e-05,1e-05,,0,0,0,Scarf 24 mm,CHECKED
+W01,C Web W01,02_Whole_A4.pdf,8,8,18.0,87.0,18.0,87.0,8e-05,1e-05,,0,0,0,Scarf 24 mm,CHECKED
+W17,C Web W17,02_Whole_A4.pdf,8,8,18.0,87.0,18.0,87.0,8e-05,1e-05,,0,0,0,Scarf 24 mm,CHECKED
+NSPb,Port nose,02_Whole_A1.pdf,1,8,599.9202,6.0,599.92,5.9505,7e-05,0.0,,0,0,0,Shape after bonding,CHECKED
+NSPc,Port nose,02_Whole_A1.pdf,1,8,599.9202,6.0,599.92,5.9505,7e-05,0.0,,0,0,0,Shape after bonding,CHECKED
+NSSa,Starboard nose,02_Whole_A1.pdf,1,8,599.9202,6.0,599.92,5.9505,7e-05,0.0,,0,0,0,Shape after bonding,CHECKED
+NSSb,Starboard nose,02_Whole_A1.pdf,1,8,599.9202,6.0,599.92,5.9505,7e-05,0.0,,0,0,0,Shape after bonding,CHECKED
+NSSc,Starboard nose,02_Whole_A1.pdf,1,8,599.9202,6.0,599.92,5.9505,7e-05,0.0,,0,0,0,Shape after bonding,CHECKED
+BCa,M4 Boom closeout,02_Whole_A4.pdf,5,8,50.0,22.9,50.0,22.9,2e-05,1e-05,,0,0,0,Check M4 fit detail,CHECKED
+BCb,M4 Boom closeout,02_Whole_A4.pdf,5,8,50.0,22.9,50.0,22.9,1e-05,0.0,,0,0,0,Check M4 fit detail,CHECKED
