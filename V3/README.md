@@ -22,3 +22,7 @@ Estimated mass is 612.72 g. Actual mass, balance, joint strength, hardware fit a
 | [Archive](09_Archive/README.md) | P1, C7 and historical MATLAB inputs |
 
 [Exploded assembly](05_Manufacturing/Assembly_Manual/M4_Exploded.pdf) · [Gluing guide](05_Manufacturing/Assembly_Manual/R7_Gluing_Guide.pdf) · [Inspection log](07_Testing_QC/Inspection_log.csv) · [File checksums](Manifest.csv)
+
+## Engineering screenshots
+
+[Thirty original SolidWorks, XFLR5 and MATLAB captures](10_Engineering_Evidence/README.md) · [Offline gallery](10_Engineering_Evidence/Gallery.html). The images document earlier studies, including the unsuccessful initial 6g solve.

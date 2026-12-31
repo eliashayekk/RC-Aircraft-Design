@@ -22,3 +22,18 @@ Copy blank logs for each airframe. Keep the headers and units. A blank field mea
 
 - [Materials list](../01_Design_Specifications/Shopping.csv) and [supplier notes](../01_Design_Specifications/Lebanon.pdf) reflect the earlier study. Prices and availability were not rechecked.
 
+## Archived application screenshots
+
+[Evidence index](../10_Engineering_Evidence/README.md) · Select a screenshot for the original image. Each caption identifies the study revision.
+
+### Nominal six-degree-of-freedom flight · R5
+
+The upper plots follow height, speed and pitch through a simulated flight. The model assumed propulsion performance. These are predictions from R5, separate from measured ground or flight data.
+
+[![Nominal six-degree-of-freedom flight](../10_Engineering_Evidence/MATLAB/R5/R5Nominal.jpg)](../10_Engineering_Evidence/MATLAB/R5/R5Nominal.jpg)
+
+### Landing sensitivity to gust timing · R5
+
+The two series compare simulated approach and flare strategies. The upper plots show wheel load and vertical speed at contact. Keep the physical test record open until measurements are available.
+
+[![Landing sensitivity to gust timing](../10_Engineering_Evidence/MATLAB/R5/R5Landing.jpg)](../10_Engineering_Evidence/MATLAB/R5/R5Landing.jpg)

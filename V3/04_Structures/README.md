@@ -35,3 +35,79 @@ The previous rudder guide contact is absent in the model. The elevator has 0.253
 
 
 [Body dimensions](Checks/M4_Dimensions.csv) · [Neutral intersections](Checks/M4_Intersections.csv) · [Rebuild record](Checks/Offset.log) · [Project index](../README.md)
+
+## Archived application screenshots
+
+[Evidence index](../10_Engineering_Evidence/README.md) · Select a screenshot for the original image. Each caption identifies the study revision.
+
+### Belly landing test model · Early_V3
+
+Constraints and applied forces on an isolated wooden member illustrate the earlier landing study.
+
+[![Belly landing test model](../10_Engineering_Evidence/SolidWorks/Early_V3/BellyLoad.jpg)](../10_Engineering_Evidence/SolidWorks/Early_V3/BellyLoad.jpg)
+
+### Belly landing stress distribution · Early_V3
+
+The contour shows how stress varies along the isolated member. This loading case cannot establish wheel or clamp strength.
+
+[![Belly landing stress distribution](../10_Engineering_Evidence/SolidWorks/Early_V3/BellyStress.jpg)](../10_Engineering_Evidence/SolidWorks/Early_V3/BellyStress.jpg)
+
+### Main and tail wheel forces · R4
+
+The arrows identify the applied forces and restrained regions in the earlier static gear case.
+
+[![Main and tail wheel forces](../10_Engineering_Evidence/SolidWorks/R4/R4Loads.jpg)](../10_Engineering_Evidence/SolidWorks/R4/R4Loads.jpg)
+
+### Gear displacement · R4
+
+The displacement contour shows where the gear flexed in the model. The displayed shape is a visualization of that case.
+
+[![Gear displacement](../10_Engineering_Evidence/SolidWorks/R4/R4Deflection.jpg)](../10_Engineering_Evidence/SolidWorks/R4/R4Deflection.jpg)
+
+### Gear stress distribution · R4
+
+The stress contour highlights the leg near the mount. The historical static case does not qualify the physical clamp.
+
+[![Gear stress distribution](../10_Engineering_Evidence/SolidWorks/R4/R4Stress.jpg)](../10_Engineering_Evidence/SolidWorks/R4/R4Stress.jpg)
+
+### Disconnected tail bodies · R5
+
+The blue selection marks bodies identified in the R5 connectivity review. The archived review reported 21 disconnected tail bodies.
+
+[![Disconnected tail bodies](../10_Engineering_Evidence/SolidWorks/R5/TailGapR5.jpg)](../10_Engineering_Evidence/SolidWorks/R5/TailGapR5.jpg)
+
+### Initial airframe stress contour · R5
+
+The first solved contour records the R5 comparison. The R5 review did not establish the required 6g structural margin.
+
+[![Initial airframe stress contour](../10_Engineering_Evidence/SolidWorks/R5/BaseStress.jpg)](../10_Engineering_Evidence/SolidWorks/R5/BaseStress.jpg)
+
+### Mesh controls before meshing · R7
+
+The settings panel documents the earlier R7 meshing setup. Compare with the completed mesh in this report.
+
+[![Mesh controls before meshing](../10_Engineering_Evidence/SolidWorks/R7/R7MeshSettings.jpg)](../10_Engineering_Evidence/SolidWorks/R7/R7MeshSettings.jpg)
+
+### Preliminary airframe mesh · R7
+
+The blue mesh covers the earlier reinforced assembly. Meshing and solving are separate stages. This view does not establish joint contact or stress convergence.
+
+[![Preliminary airframe mesh](../10_Engineering_Evidence/SolidWorks/R7/R7MeshComplete.jpg)](../10_Engineering_Evidence/SolidWorks/R7/R7MeshComplete.jpg)
+
+### 6g load setup at the 614 g reference mass · R7
+
+Magenta arrows show forces applied to the wing and tail in the Static614 study. The archived setup fixed the underside of the floor. The image records inputs only.
+
+[![6g load setup at the 614 g reference mass](../10_Engineering_Evidence/SolidWorks/R7/R7Load6.jpg)](../10_Engineering_Evidence/SolidWorks/R7/R7Load6.jpg)
+
+### Initial 6g solve stopped · R7
+
+The archived study notes report a global bonding error followed by a singular matrix. The solver produced no valid stress or safety factor. The warning describes a model failure and cannot establish physical failure of the aircraft.
+
+[![Initial 6g solve stopped](../10_Engineering_Evidence/SolidWorks/R7/Failed6.jpg)](../10_Engineering_Evidence/SolidWorks/R7/Failed6.jpg)
+
+### Isolated spar stress contour · R7
+
+The spar study used a fixed root and a uniform surrogate material. Its contour does not include whole-aircraft attachment loads.
+
+[![Isolated spar stress contour](../10_Engineering_Evidence/SolidWorks/R7/Stress7.jpg)](../10_Engineering_Evidence/SolidWorks/R7/Stress7.jpg)
